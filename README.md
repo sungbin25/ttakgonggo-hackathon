@@ -6,7 +6,29 @@
 
 - **발표 소개 페이지:** [`index.html`](index.html)
 - **앱:** [`app/index.html`](app/index.html)
-- GitHub Pages를 켜 두면 `https://sungbin25.github.io/ttakgonggo-hackathon/`(소개), `…/app/`(앱)에서 바로 열려요.
+- 웹에서 바로 열기: [소개 페이지](https://sungbin25.github.io/ttakgonggo-hackathon/) · [앱](https://sungbin25.github.io/ttakgonggo-hackathon/app/)
+
+## 🏆 수상
+
+**2026 빌드 투게더 AI 해커톤 장려상 (창업교육센터장상)** · 2026. 11. 13.
+
+<img src="docs/images/award.jpg" alt="2026 빌드 투게더 AI 해커톤 장려상(창업교육센터장상) 시상판" width="560">
+
+## 화면
+
+### 앱
+
+| 홈 · 맞춤 추천 | 검증된 공고 상세 | 주의 공고 경고 |
+|:---:|:---:|:---:|
+| <img src="docs/images/app-home.jpg" alt="홈 화면: 학과·학년 인사, 빠른 메뉴, 맞춤 공고 131개와 지역 필터" width="240"> | <img src="docs/images/app-notice-verified.jpg" alt="공고 상세: 실제 공고·검증 표시와 신청·활동 기간" width="240"> | <img src="docs/images/app-notice-caution.jpg" alt="주의가 필요한 공고: 위험 신호 5개, 텔레그램 접수·당일지급 문구" width="240"> |
+| **8가지 안전 체크** | **가로 막대 달력** | **팀원 모집 커뮤니티** |
+| <img src="docs/images/app-safety-check.jpg" alt="안전 체크: 금전·명의 취급, 요구 개인정보, 접수 채널, 보수 적정성 위험 근거" width="240"> | <img src="docs/images/app-calendar.jpg" alt="달력: 공고별 신청·활동 기간 막대와 활동 기간 겹침 상자" width="240"> | <img src="docs/images/app-community.jpg" alt="팀원 모집: 공고별 모집 글과 함께하기 버튼" width="240"> |
+
+### 소개 페이지
+
+<img src="docs/images/landing-hero.jpg" alt="소개 페이지 첫 화면: 딱공고 로고, 노트북 치는 부엉이, 숫자 띠" width="760">
+
+<img src="docs/images/landing-demo.jpg" alt="소개 페이지 04 섹션: 막대 달력과 안전 검사 움직이는 예시" width="760">
 
 ## 주요 기능
 
@@ -34,6 +56,7 @@ data/학과.json       학과 86개 (계열·관심 분야·줄임말)
 docs/기획안.md       기획 문서
 docs/작업일지.md     기능별 변경 기록
 docs/디자인토큰.md   디자인 토큰 안내
+docs/images/        수상 사진, 앱·소개 페이지 화면
 ```
 
 ## 실행 방법
