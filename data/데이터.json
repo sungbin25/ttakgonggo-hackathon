@@ -1,0 +1,7063 @@
+[
+  {
+    "id": "p01",
+    "title": "한빛공사 대학생 SNS 서포터즈 12기",
+    "host": "한빛공사",
+    "tags": [
+      "마케팅·홍보",
+      "서포터즈·기자단"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-01",
+    "applyEnd": "2026-11-16",
+    "activityStart": "2026-12-10",
+    "activityEnd": "2027-02-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생·휴학생",
+    "description": "공사 SNS 카드뉴스·숏폼 콘텐츠 월 2건 제작, 발대식 1회(대구)",
+    "award": "우수활동상 5명",
+    "link": "https://example.com/notice/p01",
+    "trust": {
+      "level": "verified",
+      "pay": "활동비 월 10만 원",
+      "hostType": "공기업"
+    }
+  },
+  {
+    "id": "p02",
+    "title": "그린웨이 청년 ESG 마케팅 아이디어 공모전",
+    "host": "그린웨이재단",
+    "tags": [
+      "환경·ESG",
+      "기획·아이디어",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-01",
+    "applyEnd": "2026-11-23",
+    "activityStart": "2026-12-01",
+    "activityEnd": "2027-01-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·졸업 2년 이내 청년, 3인 이하 팀",
+    "description": "친환경 소비를 늘리는 마케팅 아이디어 기획서 제출 후 본선 발표",
+    "award": "대상 300만 원 외 10팀",
+    "link": "https://example.com/notice/p02",
+    "trust": {
+      "level": "verified",
+      "rights": "수상작만 주최 홍보에 사용, 저작권은 응모자",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p03",
+    "title": "대구 청년 콘텐츠 기자단 5기",
+    "host": "대구청년센터",
+    "tags": [
+      "서포터즈·기자단",
+      "디자인·영상"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-10-20",
+    "applyEnd": "2026-11-10",
+    "activityStart": "2026-11-14",
+    "activityEnd": "2027-01-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대구·경북 소재 대학 재학생",
+    "description": "지역 청년 정책·행사 취재 기사 월 2건, 영상 1건 제작",
+    "award": "우수기자상 3명",
+    "link": "https://example.com/notice/p03",
+    "trust": {
+      "level": "verified",
+      "pay": "원고료 건당 5만 원",
+      "hostType": "공공기관"
+    }
+  },
+  {
+    "id": "p04",
+    "title": "코드브릿지 IT 멘토링 3기",
+    "host": "코드브릿지",
+    "tags": [
+      "IT·개발"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-12-15",
+    "activityStart": "2027-01-05",
+    "activityEnd": "2027-02-26",
+    "grades": [
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "공학",
+      "IT",
+      "자연"
+    ],
+    "eligibility": "공학·IT·자연 계열 2~4학년",
+    "description": "현직 개발자 1:1 멘토링과 팀 웹서비스 프로젝트",
+    "award": "우수 프로젝트상 2팀",
+    "link": "https://example.com/notice/p04",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p05",
+    "title": "하나로금융 대학생 홍보대사 7기",
+    "host": "하나로금융",
+    "tags": [
+      "금융·경제",
+      "마케팅·홍보"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-05",
+    "applyEnd": "2026-11-19",
+    "activityStart": "2026-12-15",
+    "activityEnd": "2027-06-30",
+    "grades": [
+      "2학년",
+      "3학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "2~3학년 재학생",
+    "description": "금융 교육 콘텐츠 제작과 캠퍼스 홍보 행사 운영",
+    "award": "최우수 홍보대사 장학금 100만 원",
+    "link": "https://example.com/notice/p05",
+    "trust": {
+      "level": "verified",
+      "pay": "활동비 월 20만 원",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p06",
+    "title": "브랜드온 청년 브랜드 마케팅 서포터즈 2기",
+    "host": "브랜드온",
+    "tags": [
+      "마케팅·홍보",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-11-24",
+    "activityStart": "2026-12-05",
+    "activityEnd": "2027-02-20",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "로컬 브랜드 SNS 캠페인 기획·운영",
+    "award": "우수팀 상품",
+    "link": "https://example.com/notice/p06",
+    "trust": {
+      "level": "verified",
+      "pay": "활동비 월 5만 원",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p07",
+    "title": "함께걷는 지역아동 학습 멘토링",
+    "host": "함께걷는복지관",
+    "tags": [
+      "사회공헌·봉사"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-01",
+    "applyEnd": "2026-11-25",
+    "activityStart": "2026-12-01",
+    "activityEnd": "2027-02-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "지역아동센터 초등학생 주 1회 학습 지도",
+    "award": "",
+    "link": "https://example.com/notice/p07",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p08",
+    "title": "청춘나눔 겨울 해외봉사단",
+    "host": "청춘나눔재단",
+    "tags": [
+      "글로벌·해외",
+      "사회공헌·봉사"
+    ],
+    "region": "해외",
+    "applyStart": "2026-11-03",
+    "applyEnd": "2026-11-28",
+    "activityStart": "2027-01-08",
+    "activityEnd": "2027-01-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생, 3주 참여 가능자",
+    "description": "베트남 농촌 마을 교육 봉사 3주",
+    "award": "",
+    "link": "https://example.com/notice/p08",
+    "trust": {
+      "level": "check",
+      "fee": "항공료 일부 자부담 30만 원(공식 안내)",
+      "hostType": "비영리"
+    },
+    "rawText": "선발자는 항공료 일부(30만 원)를 자부담하며, 숙식과 보험은 재단이 지원합니다. 자부담금은 합격 후 재단 공식 계좌로 납부합니다."
+  },
+  {
+    "id": "p09",
+    "title": "로컬 창업 아이디어 캠프",
+    "host": "대구창업허브",
+    "tags": [
+      "창업",
+      "기획·아이디어"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-15",
+    "applyEnd": "2026-12-10",
+    "activityStart": "2027-01-10",
+    "activityEnd": "2027-01-12",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·졸업 2년 이내",
+    "description": "2박 3일 아이디어 검증·피칭 캠프",
+    "award": "우수팀 사업화 지원금 200만 원",
+    "link": "https://example.com/notice/p09",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관"
+    }
+  },
+  {
+    "id": "p10",
+    "title": "무브스튜디오 숏폼 영상 공모전",
+    "host": "무브스튜디오",
+    "tags": [
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-01",
+    "applyEnd": "2026-12-12",
+    "activityStart": "2026-12-15",
+    "activityEnd": "2027-01-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "전 계열 대학생",
+    "description": "'우리 동네' 주제 60초 숏폼 영상 제작",
+    "award": "대상 200만 원",
+    "link": "https://example.com/notice/p10",
+    "trust": {
+      "level": "verified",
+      "rights": "수상작만 주최 홍보에 사용, 저작권은 응모자",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p11",
+    "title": "브랜드랩 청년 마케팅 실무 아카데미",
+    "host": "브랜드랩",
+    "tags": [
+      "마케팅·홍보",
+      "기획·아이디어"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-20",
+    "applyEnd": "2026-12-20",
+    "activityStart": "2027-01-04",
+    "activityEnd": "2027-02-12",
+    "grades": [
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "3~4학년·졸업예정·졸업생",
+    "description": "실무자 강의 6주와 실제 브랜드 과제 수행",
+    "award": "",
+    "link": "https://example.com/notice/p11",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p12",
+    "title": "대한에너지 대학생 기자단",
+    "host": "대한에너지공사",
+    "tags": [
+      "서포터즈·기자단",
+      "환경·ESG"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-12",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-12-20",
+    "activityEnd": "2027-05-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "에너지 전환 이슈 기사 월 1건 작성",
+    "award": "우수기자 해외연수",
+    "link": "https://example.com/notice/p12",
+    "trust": {
+      "level": "verified",
+      "pay": "원고료 건당 7만 원",
+      "hostType": "공기업",
+      "verifiedAt": "2026-09-28"
+    }
+  },
+  {
+    "id": "p13",
+    "title": "미래창업재단 대학생 창업동아리 지원",
+    "host": "미래창업재단",
+    "tags": [
+      "창업"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-18",
+    "applyEnd": "2026-12-18",
+    "activityStart": "2027-02-01",
+    "activityEnd": "2027-06-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생 3~5인 창업동아리",
+    "description": "창업 아이템 개발 활동비와 멘토링 지원",
+    "award": "우수 동아리 최대 500만 원",
+    "link": "https://forms.example/apply-p13",
+    "trust": {
+      "level": "check",
+      "verifiedAt": "",
+      "verifiedBy": "주최 공식 홈페이지에서 같은 공고를 아직 확인하지 못함",
+      "channel": "구글폼",
+      "hostType": "비영리"
+    },
+    "rawText": "지원은 아래 구글폼으로 받습니다. 선정 결과는 개별 연락드립니다."
+  },
+  {
+    "id": "p14",
+    "title": "한아시아 글로벌 청년 리더 교류",
+    "host": "한아시아교류원",
+    "tags": [
+      "글로벌·해외",
+      "기획·아이디어"
+    ],
+    "region": "해외",
+    "applyStart": "2026-11-20",
+    "applyEnd": "2026-12-05",
+    "activityStart": "2027-02-02",
+    "activityEnd": "2027-02-13",
+    "grades": [
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "2~4학년, 어학 성적 무관",
+    "description": "아시아 5개국 대학생과 사회문제 해결 프로젝트",
+    "award": "",
+    "link": "https://example.com/notice/p14",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p15",
+    "title": "머니랩 핀테크 아이디어 해커톤",
+    "host": "머니랩",
+    "tags": [
+      "금융·경제",
+      "IT·개발",
+      "창업"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-25",
+    "applyEnd": "2026-12-22",
+    "activityStart": "2027-01-16",
+    "activityEnd": "2027-01-17",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·취업준비생 2~4인 팀",
+    "description": "무박 2일 핀테크 서비스 기획·시연",
+    "award": "대상 300만 원",
+    "link": "https://example.com/notice/p15",
+    "trust": {
+      "level": "check",
+      "rights": "응모작 전체의 저작권과 사업화 권리는 주최 측에 귀속",
+      "hostType": "기업"
+    },
+    "rawText": "제출된 모든 응모작의 저작권 및 사업화 권리는 주최 측에 귀속됩니다."
+  },
+  {
+    "id": "p16",
+    "title": "대구 공공디자인 대학생 공모전",
+    "host": "대구디자인센터",
+    "tags": [
+      "디자인·영상",
+      "사회공헌·봉사"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-12-01",
+    "applyEnd": "2027-01-10",
+    "activityStart": "2027-01-20",
+    "activityEnd": "2027-03-10",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "전 계열 대학생",
+    "description": "버스정류장·골목 안내물 개선 디자인 제안",
+    "award": "대상 시장상",
+    "link": "https://example.com/notice/p16",
+    "trust": {
+      "level": "verified",
+      "rights": "수상작만 주최 홍보에 사용, 저작권은 응모자",
+      "hostType": "공공기관"
+    }
+  },
+  {
+    "id": "p17",
+    "title": "그린캠퍼스 ESG 서포터즈",
+    "host": "그린캠퍼스협의회",
+    "tags": [
+      "환경·ESG",
+      "서포터즈·기자단"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-12-01",
+    "applyEnd": "2026-12-21",
+    "activityStart": "2027-01-10",
+    "activityEnd": "2027-04-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "캠퍼스 탄소 줄이기 캠페인 운영과 SNS 홍보",
+    "award": "우수활동상",
+    "link": "https://example.com/notice/p17",
+    "trust": {
+      "level": "verified",
+      "pay": "활동비 월 5만 원",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p18",
+    "title": "청년 AI 서비스 기획단",
+    "host": "디지털청년원",
+    "tags": [
+      "IT·개발",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-12-05",
+    "applyEnd": "2027-01-05",
+    "activityStart": "2027-01-20",
+    "activityEnd": "2027-03-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "전공 무관 대학생·취업준비생",
+    "description": "생활 문제를 푸는 AI 서비스 기획서 작성",
+    "award": "우수 기획서 상금 100만 원",
+    "link": "https://example.com/notice/p18",
+    "trust": {
+      "level": "check",
+      "contact": "담당자 개인 이메일",
+      "hostType": "공공기관"
+    },
+    "rawText": "문의는 담당자 개인 메일(gmail)로 보내 주세요."
+  },
+  {
+    "id": "p19",
+    "title": "지역상생 마케팅 리그",
+    "host": "상생마켓협회",
+    "tags": [
+      "마케팅·홍보",
+      "사회공헌·봉사"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2027-01-05",
+    "applyEnd": "2027-01-25",
+    "activityStart": "2027-02-10",
+    "activityEnd": "2027-04-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생 3인 팀",
+    "description": "전통시장 점포와 짝을 이뤄 홍보 캠페인 운영",
+    "award": "최우수팀 150만 원",
+    "link": "https://example.com/notice/p19",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p20",
+    "title": "우리미래은행 봄학기 금융 서포터즈",
+    "host": "우리미래은행",
+    "tags": [
+      "금융·경제",
+      "서포터즈·기자단"
+    ],
+    "region": "온라인",
+    "applyStart": "2027-02-01",
+    "applyEnd": "2027-02-28",
+    "activityStart": "2027-03-15",
+    "activityEnd": "2027-06-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "청년 금융 정보 콘텐츠 제작",
+    "award": "우수 서포터즈 장학금",
+    "link": "https://example.com/notice/p20",
+    "trust": {
+      "level": "verified",
+      "pay": "활동비 월 10만 원",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p21",
+    "title": "브랜드온 여름 마케팅 서포터즈 4기",
+    "host": "브랜드온",
+    "tags": [
+      "마케팅·홍보",
+      "서포터즈·기자단"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-05-01",
+    "applyEnd": "2026-05-31",
+    "activityStart": "2026-06-15",
+    "activityEnd": "2026-09-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "브랜드 SNS 카드뉴스 기획·제작",
+    "award": "우수활동상",
+    "link": "https://example.com/notice/p21",
+    "trust": {
+      "level": "verified",
+      "pay": "활동비 월 10만 원",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p22",
+    "title": "그린웨이 청년 ESG 아이디어톤 2026",
+    "host": "그린웨이재단",
+    "tags": [
+      "환경·ESG",
+      "기획·아이디어"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-06-20",
+    "applyEnd": "2026-07-20",
+    "activityStart": "2026-08-20",
+    "activityEnd": "2026-08-22",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생 3~4인 팀",
+    "description": "2박 3일 ESG 캠페인 아이디어톤",
+    "award": "장려상",
+    "link": "https://example.com/notice/p22",
+    "trust": {
+      "level": "verified",
+      "rights": "수상작만 주최 홍보에 사용, 저작권은 응모자",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p23",
+    "title": "하나로 청년 금융 아카데미",
+    "host": "하나로금융",
+    "tags": [
+      "금융·경제"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-08-01",
+    "applyEnd": "2026-08-31",
+    "activityStart": "2026-09-15",
+    "activityEnd": "2026-11-08",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "8주 금융 기초 강의와 모의 투자 과제",
+    "award": "",
+    "link": "https://example.com/notice/p23",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p24",
+    "title": "한빛대학교 가을 캠퍼스 홍보대사",
+    "host": "한빛대학교 대외협력처",
+    "tags": [
+      "마케팅·홍보"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-10-01",
+    "applyEnd": "2026-11-05",
+    "activityStart": "2026-11-20",
+    "activityEnd": "2027-02-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "1~3학년 재학생",
+    "description": "입시 설명회 안내와 캠퍼스 투어 운영",
+    "award": "",
+    "link": "https://example.com/notice/p24",
+    "trust": {
+      "level": "verified",
+      "hostType": "대학"
+    }
+  },
+  {
+    "id": "p25",
+    "title": "SNS 마케팅 크리에이터 서포터즈 1기",
+    "host": "크리에이터랩코리아",
+    "tags": [
+      "마케팅·홍보",
+      "서포터즈·기자단"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-11-18",
+    "activityStart": "2026-11-25",
+    "activityEnd": "2027-01-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "누구나 지원 가능",
+    "description": "브랜드 제품 SNS 홍보와 판매",
+    "award": "판매 우수자 수당",
+    "link": "https://forms.example/creator-1",
+    "trust": {
+      "level": "caution",
+      "verifiedAt": "",
+      "verifiedBy": "공식 출처 확인 불가",
+      "hostType": "미상",
+      "officialDomain": "",
+      "channel": "구글폼 + 오픈채팅",
+      "fee": "교육비 9만 원 선입금",
+      "info": [
+        "이름",
+        "연락처",
+        "생년월일",
+        "주소"
+      ],
+      "pay": "판매 실적에 따라 수당",
+      "contact": "오픈채팅"
+    },
+    "rawText": "활동 전 필수 교육을 위해 교육비 9만 원을 입금하시면 교육 키트를 보내 드립니다. 활동 중 브랜드 제품 판매 실적에 따라 월 최대 200만 원 수당을 지급합니다. 지인 5명 이상 모집 시 추가 보너스! 문의는 오픈채팅으로만 받습니다."
+  },
+  {
+    "id": "p26",
+    "title": "대학생 브랜드 홍보단 긴급 모집",
+    "host": "넥스트브랜드",
+    "tags": [
+      "마케팅·홍보",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-12",
+    "applyEnd": "2026-11-17",
+    "activityStart": "2026-11-20",
+    "activityEnd": "2026-12-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "초보 가능, 누구나",
+    "description": "간단한 홍보 업무와 고객 대금 전달",
+    "award": "",
+    "link": "https://short.example/x7Kq",
+    "trust": {
+      "level": "caution",
+      "verifiedAt": "",
+      "verifiedBy": "공식 출처 확인 불가",
+      "hostType": "미상",
+      "officialDomain": "",
+      "channel": "텔레그램",
+      "info": [
+        "이름",
+        "연락처",
+        "신분증 사본",
+        "체크카드",
+        "계좌 비밀번호"
+      ],
+      "pay": "일당 25만 원 당일지급",
+      "contact": "텔레그램 ID"
+    },
+    "rawText": "간단한 홍보 업무, 초보 가능, 일당 25만 원 당일지급! 활동비 지급용 체크카드와 비밀번호, 신분증 사본을 지원 시 함께 보내 주세요. 일부 업무로 고객 대금을 현금으로 받아 지정 계좌로 송금하는 일이 있습니다. 지원은 텔레그램 ID demo_hr 로만 받습니다."
+  },
+  {
+    "id": "p27",
+    "title": "글로벌 마케팅 해외 인턴 (동남아 지사)",
+    "host": "에이플러스글로벌",
+    "tags": [
+      "글로벌·해외",
+      "마케팅·홍보"
+    ],
+    "region": "해외",
+    "applyStart": "2026-11-05",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-12-10",
+    "activityEnd": "2027-06-10",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "경력·어학 무관, 즉시 출국 가능자",
+    "description": "현지 지사 온라인 마케팅·고객 상담(TM·채팅)",
+    "award": "",
+    "link": "https://short.example/g9Zp",
+    "trust": {
+      "level": "caution",
+      "verifiedAt": "",
+      "verifiedBy": "공식 출처 확인 불가",
+      "hostType": "미상",
+      "officialDomain": "",
+      "channel": "인스타그램 DM",
+      "info": [
+        "이름",
+        "연락처",
+        "여권 사본"
+      ],
+      "pay": "월 1,000만 원 이상 보장",
+      "contact": "인스타그램 DM"
+    },
+    "rawText": "경력·어학 무관, 월 1,000만 원 이상 보장! 비자 없이 바로 근무 가능하며 항공권과 숙소를 무료로 제공합니다. 여권은 현지 도착 후 회사가 안전하게 보관합니다. 면접 없이 DM으로 바로 합격 안내."
+  },
+  {
+    "id": "p28",
+    "title": "대구 청년정책 서포터즈 3기",
+    "host": "대구청년정책네트워크",
+    "tags": [
+      "서포터즈·기자단",
+      "사회공헌·봉사"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-05",
+    "applyEnd": "2026-11-21",
+    "activityStart": "2026-12-01",
+    "activityEnd": "2027-03-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대구·경북 거주 또는 재학 대학생",
+    "description": "청년정책 카드뉴스 제작과 정책 설명회 운영 지원",
+    "award": "우수 서포터즈 표창",
+    "link": "https://example.com/notice/p28",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관",
+      "pay": "활동비 월 8만 원"
+    }
+  },
+  {
+    "id": "p29",
+    "title": "그린리프 제로웨이스트 캠페인단",
+    "host": "그린리프",
+    "tags": [
+      "환경·ESG",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-11-27",
+    "activityStart": "2026-12-05",
+    "activityEnd": "2027-02-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "제로웨이스트 챌린지 기획과 SNS 운영",
+    "award": "우수팀 50만 원",
+    "link": "https://example.com/notice/p29",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p30",
+    "title": "넥스트코드 대학생 개발 캠프",
+    "host": "넥스트코드",
+    "tags": [
+      "IT·개발"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-15",
+    "applyEnd": "2026-12-08",
+    "activityStart": "2027-01-06",
+    "activityEnd": "2027-02-20",
+    "grades": [
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "공학",
+      "IT",
+      "자연"
+    ],
+    "eligibility": "프로그래밍 기초 이수자",
+    "description": "6주 웹·앱 개발 부트캠프와 팀 프로젝트",
+    "award": "최우수팀 채용 연계 면접",
+    "link": "https://example.com/notice/p30",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p31",
+    "title": "모두의 생활 디자인 공모전",
+    "host": "한국생활디자인협회",
+    "tags": [
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-01",
+    "applyEnd": "2026-12-15",
+    "activityStart": "2026-12-20",
+    "activityEnd": "2027-01-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·졸업 2년 이내",
+    "description": "생활 속 불편을 해결하는 제품·서비스 디자인 제안",
+    "award": "대상 300만 원",
+    "link": "https://example.com/notice/p31",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리",
+      "rights": "수상작만 주최 홍보에 사용, 저작권은 응모자"
+    }
+  },
+  {
+    "id": "p32",
+    "title": "청년 금융 리터러시 기자단",
+    "host": "한빛증권",
+    "tags": [
+      "금융·경제",
+      "서포터즈·기자단"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-12",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-12-10",
+    "activityEnd": "2027-05-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "청년 대상 금융 상식 기사 월 2건 작성",
+    "award": "우수기자 장학금 50만 원",
+    "link": "https://example.com/notice/p32",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업",
+      "pay": "원고료 건당 5만 원"
+    }
+  },
+  {
+    "id": "p33",
+    "title": "경북 로컬푸드 마케팅 서포터즈",
+    "host": "경북농식품진흥원",
+    "tags": [
+      "마케팅·홍보",
+      "서포터즈·기자단"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-18",
+    "applyEnd": "2026-12-05",
+    "activityStart": "2026-12-15",
+    "activityEnd": "2027-03-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "지역 농산물 홍보 콘텐츠 제작과 팝업 행사 운영",
+    "award": "우수활동상",
+    "link": "https://example.com/notice/p33",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관",
+      "pay": "활동비 월 10만 원"
+    }
+  },
+  {
+    "id": "p34",
+    "title": "아시아 청년 교류단 겨울기",
+    "host": "아시아청년교류재단",
+    "tags": [
+      "글로벌·해외",
+      "기획·아이디어"
+    ],
+    "region": "해외",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-12-01",
+    "activityStart": "2027-01-15",
+    "activityEnd": "2027-01-29",
+    "grades": [
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "2~4학년, 영어 의사소통 가능자",
+    "description": "일본·대만 대학생과 지역 문제 해결 워크숍",
+    "award": "",
+    "link": "https://example.com/notice/p34",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리",
+      "fee": "항공료 일부 자부담 20만 원(공식 안내)"
+    },
+    "rawText": "선발자는 항공료 일부(20만 원)를 자부담하며, 숙식은 재단이 지원합니다. 자부담금은 합격 후 재단 공식 계좌로 납부합니다."
+  },
+  {
+    "id": "p35",
+    "title": "소셜벤처 아이디어 경진대회",
+    "host": "대구창업허브",
+    "tags": [
+      "창업",
+      "사회공헌·봉사"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-20",
+    "applyEnd": "2026-12-20",
+    "activityStart": "2027-01-20",
+    "activityEnd": "2027-02-10",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·예비창업자",
+    "description": "사회문제를 해결하는 창업 아이템 발표",
+    "award": "대상 500만 원 사업화 지원",
+    "link": "https://example.com/notice/p35",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관"
+    }
+  },
+  {
+    "id": "p36",
+    "title": "캠퍼스 영상 크리에이터 3기",
+    "host": "무브스튜디오",
+    "tags": [
+      "디자인·영상",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-08",
+    "applyEnd": "2026-11-24",
+    "activityStart": "2026-12-01",
+    "activityEnd": "2027-02-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "영상 편집 가능자",
+    "description": "기업 브랜드 숏폼 월 2편 제작",
+    "award": "우수 크리에이터 상금",
+    "link": "https://example.com/notice/p36",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업",
+      "pay": "제작비 편당 7만 원"
+    }
+  },
+  {
+    "id": "p37",
+    "title": "지역아동센터 겨울 캠프 봉사단",
+    "host": "희망나눔복지재단",
+    "tags": [
+      "사회공헌·봉사"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-15",
+    "applyEnd": "2026-12-10",
+    "activityStart": "2027-01-05",
+    "activityEnd": "2027-01-09",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "아동 대상 4박 5일 겨울 캠프 운영",
+    "award": "봉사시간 인증",
+    "link": "https://example.com/notice/p37",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p38",
+    "title": "공공데이터 활용 아이디어 공모전",
+    "host": "디지털청년원",
+    "tags": [
+      "IT·개발",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-12-01",
+    "applyEnd": "2027-01-15",
+    "activityStart": "2027-02-01",
+    "activityEnd": "2027-02-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·일반 청년",
+    "description": "공공데이터로 생활 문제를 푸는 서비스 기획",
+    "award": "최우수 200만 원",
+    "link": "https://example.com/notice/p38",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관"
+    }
+  },
+  {
+    "id": "p39",
+    "title": "ESG 경영 리포터즈",
+    "host": "지속가능경영포럼",
+    "tags": [
+      "환경·ESG",
+      "서포터즈·기자단"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-14",
+    "applyEnd": "2026-12-02",
+    "activityStart": "2027-01-02",
+    "activityEnd": "2027-04-30",
+    "grades": [
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "사회·경영",
+      "인문"
+    ],
+    "eligibility": "2~4학년",
+    "description": "기업 ESG 사례 취재 기사 작성",
+    "award": "우수 리포터 표창",
+    "link": "https://example.com/notice/p39",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p40",
+    "title": "청년 창업 피칭데이",
+    "host": "경북창조혁신센터",
+    "tags": [
+      "창업"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-12-01",
+    "applyEnd": "2026-12-26",
+    "activityStart": "2027-01-14",
+    "activityEnd": "2027-01-14",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "예비창업 대학생",
+    "description": "투자자 앞 5분 피칭과 멘토링",
+    "award": "우수팀 입주 공간 지원",
+    "link": "https://example.com/notice/p40",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관"
+    }
+  },
+  {
+    "id": "p41",
+    "title": "브랜드 마케팅 챌린지",
+    "host": "브랜드랩",
+    "tags": [
+      "마케팅·홍보",
+      "기획·아이디어"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-25",
+    "applyEnd": "2026-12-18",
+    "activityStart": "2027-01-08",
+    "activityEnd": "2027-02-05",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생 3인 팀",
+    "description": "실제 브랜드 과제로 마케팅 전략 제안",
+    "award": "대상 300만 원",
+    "link": "https://example.com/notice/p41",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p42",
+    "title": "대학생 핀테크 서포터즈",
+    "host": "페이브릿지",
+    "tags": [
+      "금융·경제",
+      "IT·개발"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-16",
+    "applyEnd": "2026-12-06",
+    "activityStart": "2027-01-02",
+    "activityEnd": "2027-03-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "핀테크 서비스 체험 리뷰와 개선 아이디어 제안",
+    "award": "우수 서포터즈 상품",
+    "link": "https://example.com/notice/p42",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업",
+      "pay": "활동비 월 10만 원"
+    }
+  },
+  {
+    "id": "p43",
+    "title": "청춘나눔 봄학기 해외봉사단",
+    "host": "청춘나눔재단",
+    "tags": [
+      "글로벌·해외",
+      "사회공헌·봉사"
+    ],
+    "region": "해외",
+    "applyStart": "2027-01-05",
+    "applyEnd": "2027-02-05",
+    "activityStart": "2027-03-02",
+    "activityEnd": "2027-03-20",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "몽골 지역 아동 교육 봉사",
+    "award": "",
+    "link": "https://example.com/notice/p43",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p44",
+    "title": "대구 청년 기자단 영상팀",
+    "host": "대구청년센터",
+    "tags": [
+      "서포터즈·기자단",
+      "디자인·영상"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-12-02",
+    "applyEnd": "2026-12-22",
+    "activityStart": "2027-01-10",
+    "activityEnd": "2027-04-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대구·경북 소재 대학 재학생",
+    "description": "청년 정책 소개 영상 월 1편 제작",
+    "award": "우수작 상금",
+    "link": "https://example.com/notice/p44",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관"
+    }
+  },
+  {
+    "id": "p45",
+    "title": "청년 AI 서비스 해커톤",
+    "host": "디지털청년원",
+    "tags": [
+      "IT·개발",
+      "창업"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-12-05",
+    "applyEnd": "2027-01-10",
+    "activityStart": "2027-01-23",
+    "activityEnd": "2027-01-24",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·취업준비생 2~4인 팀",
+    "description": "무박 2일 AI 서비스 개발과 시연",
+    "award": "대상 300만 원",
+    "link": "https://example.com/notice/p45",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관"
+    }
+  },
+  {
+    "id": "p46",
+    "title": "사회혁신 리빙랩 참여단",
+    "host": "대구사회혁신센터",
+    "tags": [
+      "사회공헌·봉사",
+      "기획·아이디어"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-11",
+    "applyEnd": "2026-11-28",
+    "activityStart": "2026-12-08",
+    "activityEnd": "2027-02-26",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "주민과 함께 동네 문제를 해결하는 실험 프로젝트",
+    "award": "활동 인증서",
+    "link": "https://example.com/notice/p46",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관",
+      "pay": "활동비 월 15만 원"
+    }
+  },
+  {
+    "id": "p47",
+    "title": "대학생 경제 토론대회",
+    "host": "한국경제교육원",
+    "tags": [
+      "금융·경제",
+      "기획·아이디어"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-12-01",
+    "applyEnd": "2026-12-28",
+    "activityStart": "2027-02-04",
+    "activityEnd": "2027-02-05",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "사회·경영",
+      "인문"
+    ],
+    "eligibility": "대학생 2인 팀",
+    "description": "경제 이슈 찬반 토론",
+    "award": "대상 200만 원",
+    "link": "https://example.com/notice/p47",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p48",
+    "title": "친환경 패키지 디자인 공모전",
+    "host": "그린웨이재단",
+    "tags": [
+      "디자인·영상",
+      "환경·ESG"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-20",
+    "applyEnd": "2027-01-08",
+    "activityStart": "2027-01-20",
+    "activityEnd": "2027-02-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·졸업 2년 이내",
+    "description": "친환경 포장재 디자인 제안",
+    "award": "대상 250만 원",
+    "link": "https://example.com/notice/p48",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리",
+      "rights": "수상작만 주최 홍보에 사용, 저작권은 응모자"
+    }
+  },
+  {
+    "id": "p49",
+    "title": "한빛수자원공사 대학생 홍보대사 7기",
+    "host": "한빛수자원공사",
+    "tags": [
+      "마케팅·홍보",
+      "서포터즈·기자단"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-22",
+    "applyEnd": "2026-12-12",
+    "activityStart": "2027-01-05",
+    "activityEnd": "2027-06-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "물 절약 캠페인 콘텐츠 제작",
+    "award": "우수 홍보대사 해외연수",
+    "link": "https://example.com/notice/p49",
+    "trust": {
+      "level": "verified",
+      "hostType": "공기업",
+      "pay": "활동비 월 10만 원"
+    }
+  },
+  {
+    "id": "p50",
+    "title": "청년 UX 리서치 프로젝트",
+    "host": "유저랩",
+    "tags": [
+      "IT·개발",
+      "디자인·영상",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-28",
+    "applyEnd": "2026-12-19",
+    "activityStart": "2027-01-04",
+    "activityEnd": "2027-02-26",
+    "grades": [
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "2~4학년",
+    "description": "실제 앱 사용성 조사와 개선안 보고서 작성",
+    "award": "우수 리서처 인턴 연계",
+    "link": "https://example.com/notice/p50",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p51",
+    "title": "경북 농촌 일손 돕기 봉사단",
+    "host": "경북농촌봉사회",
+    "tags": [
+      "사회공헌·봉사"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2027-02-01",
+    "applyEnd": "2027-03-10",
+    "activityStart": "2027-04-01",
+    "activityEnd": "2027-05-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "주말 농촌 일손 돕기",
+    "award": "봉사시간 인증",
+    "link": "https://example.com/notice/p51",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p52",
+    "title": "지역 스타트업 인턴십 매칭",
+    "host": "대구창업허브",
+    "tags": [
+      "창업",
+      "IT·개발"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-12-10",
+    "applyEnd": "2027-01-10",
+    "activityStart": "2027-01-20",
+    "activityEnd": "2027-02-27",
+    "grades": [
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "3~4학년·졸업예정·졸업생",
+    "description": "지역 스타트업 6주 인턴십",
+    "award": "",
+    "link": "https://example.com/notice/p52",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관",
+      "pay": "인턴 급여 월 180만 원"
+    }
+  },
+  {
+    "id": "p53",
+    "title": "청소년 코딩 멘토단",
+    "host": "코드브릿지",
+    "tags": [
+      "IT·개발",
+      "사회공헌·봉사"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-17",
+    "applyEnd": "2026-12-07",
+    "activityStart": "2026-12-14",
+    "activityEnd": "2027-02-22",
+    "grades": [
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "공학",
+      "IT",
+      "자연"
+    ],
+    "eligibility": "공학·IT·자연 계열 2~4학년",
+    "description": "중학생 코딩 수업 보조",
+    "award": "우수 멘토 장학금",
+    "link": "https://example.com/notice/p53",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업",
+      "pay": "활동비 회당 3만 원"
+    }
+  },
+  {
+    "id": "p54",
+    "title": "경북 문화유산 홍보 영상 공모전",
+    "host": "경북문화재단",
+    "tags": [
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-12-01",
+    "applyEnd": "2027-01-20",
+    "activityStart": "2027-02-01",
+    "activityEnd": "2027-02-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생 부문 별도 접수",
+    "description": "지역 문화유산을 소개하는 1분 영상",
+    "award": "대상 200만 원",
+    "link": "https://example.com/notice/p54",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관",
+      "rights": "수상작만 주최 홍보에 사용, 저작권은 응모자"
+    }
+  },
+  {
+    "id": "p55",
+    "title": "금융 데이터 분석 경진대회",
+    "host": "하나로금융",
+    "tags": [
+      "금융·경제",
+      "IT·개발"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-12-05",
+    "applyEnd": "2027-01-05",
+    "activityStart": "2027-01-12",
+    "activityEnd": "2027-02-09",
+    "grades": [
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "2~4학년 팀",
+    "description": "금융 데이터로 고객 이탈을 예측하는 분석 과제",
+    "award": "대상 300만 원과 인턴 기회",
+    "link": "https://example.com/notice/p55",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업"
+    }
+  },
+  {
+    "id": "p56",
+    "title": "대학생 청년정책 제안단",
+    "host": "청년정책연구원",
+    "tags": [
+      "기획·아이디어",
+      "사회공헌·봉사"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-13",
+    "applyEnd": "2026-12-03",
+    "activityStart": "2026-12-15",
+    "activityEnd": "2027-03-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "청년 정책 리서치와 제안서 작성",
+    "award": "우수 제안 표창",
+    "link": "https://example.com/notice/p56",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관"
+    }
+  },
+  {
+    "id": "p57",
+    "title": "친환경 캠퍼스 챌린지",
+    "host": "그린캠퍼스협의회",
+    "tags": [
+      "환경·ESG"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-19",
+    "applyEnd": "2026-12-10",
+    "activityStart": "2026-12-15",
+    "activityEnd": "2027-01-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "캠퍼스 탄소 줄이기 실천 챌린지",
+    "award": "우수 학교 상패",
+    "link": "https://example.com/notice/p57",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p58",
+    "title": "싱가포르 해외 마케팅 인턴십",
+    "host": "글로벌무역지원센터",
+    "tags": [
+      "글로벌·해외",
+      "마케팅·홍보"
+    ],
+    "region": "해외",
+    "applyStart": "2026-12-01",
+    "applyEnd": "2026-12-28",
+    "activityStart": "2027-02-15",
+    "activityEnd": "2027-06-30",
+    "grades": [
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "3~4학년·졸업예정·졸업생, 영어 가능자",
+    "description": "현지 지사 마케팅 실무 인턴",
+    "award": "",
+    "link": "https://example.com/notice/p58",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관",
+      "pay": "체재비 지원(공식 안내)"
+    }
+  },
+  {
+    "id": "p59",
+    "title": "달구벌 스포츠 서포터즈",
+    "host": "달구벌스포츠재단",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2027-01-05",
+    "applyEnd": "2027-01-31",
+    "activityStart": "2027-03-01",
+    "activityEnd": "2027-10-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "경기장 이벤트 운영과 SNS 홍보",
+    "award": "우수 서포터즈 시즌권",
+    "link": "https://example.com/notice/p59",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p60",
+    "title": "대학 창업동아리 성장 지원",
+    "host": "미래창업재단",
+    "tags": [
+      "창업"
+    ],
+    "region": "전국",
+    "applyStart": "2027-01-10",
+    "applyEnd": "2027-02-10",
+    "activityStart": "2027-03-01",
+    "activityEnd": "2027-08-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 창업동아리",
+    "description": "창업 아이템 개발 활동비와 멘토링 지원",
+    "award": "최대 700만 원",
+    "link": "https://example.com/notice/p60",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p61",
+    "title": "대학생 콘텐츠 기획단",
+    "host": "크리에이트코리아",
+    "tags": [
+      "마케팅·홍보",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-14",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-12-05",
+    "activityEnd": "2027-02-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "기업 콘텐츠 기획과 SNS 운영",
+    "award": "",
+    "link": "https://forms.example/content-61",
+    "trust": {
+      "level": "check",
+      "hostType": "기업",
+      "verifiedAt": "",
+      "verifiedBy": "주최 공식 홈페이지에서 같은 공고를 아직 확인하지 못함",
+      "channel": "구글폼"
+    },
+    "rawText": "지원은 구글폼으로 받으며 합격자는 개별 연락드립니다."
+  },
+  {
+    "id": "p62",
+    "title": "겨울 축제 현장 홍보단",
+    "host": "축제기획사 하늘",
+    "tags": [
+      "마케팅·홍보",
+      "서포터즈·기자단"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-16",
+    "applyEnd": "2026-12-01",
+    "activityStart": "2026-12-10",
+    "activityEnd": "2027-01-10",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "겨울 축제 현장 홍보와 안내",
+    "award": "",
+    "link": "https://example.com/notice/p62",
+    "trust": {
+      "level": "check",
+      "hostType": "기업",
+      "verifiedAt": "",
+      "verifiedBy": "주최 공식 홈페이지에서 같은 공고를 아직 확인하지 못함",
+      "contact": "담당자 개인 휴대폰"
+    },
+    "rawText": "문의는 담당자 개인 휴대폰으로 연락 주세요."
+  },
+  {
+    "id": "p63",
+    "title": "툰스튜디오 신인 웹툰 공모전",
+    "host": "툰스튜디오",
+    "tags": [
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-20",
+    "applyEnd": "2027-01-15",
+    "activityStart": "2027-01-25",
+    "activityEnd": "2027-02-25",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·일반 청년",
+    "description": "단편 웹툰 원고 제출",
+    "award": "대상 300만 원",
+    "link": "https://example.com/notice/p63",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업",
+      "rights": "응모작 전체의 저작권은 주최 측에 귀속"
+    },
+    "rawText": "제출된 모든 응모작의 저작권은 주최 측에 귀속됩니다."
+  },
+  {
+    "id": "p64",
+    "title": "청년 여행 크리에이터",
+    "host": "트립메이트",
+    "tags": [
+      "글로벌·해외",
+      "디자인·영상"
+    ],
+    "region": "해외",
+    "applyStart": "2026-12-01",
+    "applyEnd": "2026-12-20",
+    "activityStart": "2027-01-10",
+    "activityEnd": "2027-01-20",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "해외 소도시 여행 콘텐츠 제작",
+    "award": "우수 크리에이터 상금",
+    "link": "https://example.com/notice/p64",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업",
+      "fee": "숙박비 일부 자부담 15만 원"
+    },
+    "rawText": "숙박비 일부(15만 원)는 참가자가 자부담합니다."
+  },
+  {
+    "id": "p65",
+    "title": "AI 데이터 라벨링 서포터즈",
+    "host": "데이터웍스",
+    "tags": [
+      "IT·개발"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-18",
+    "applyEnd": "2026-12-04",
+    "activityStart": "2026-12-10",
+    "activityEnd": "2027-02-10",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "AI 학습 데이터 검수와 라벨링",
+    "award": "",
+    "link": "https://example.com/notice/p65",
+    "trust": {
+      "level": "check",
+      "hostType": "기업",
+      "verifiedAt": "",
+      "verifiedBy": "주최 공식 홈페이지에서 같은 공고를 아직 확인하지 못함",
+      "pay": "작업 건수에 따라 수당"
+    },
+    "rawText": "누구나 쉽게 참여할 수 있으며 작업 건수에 따라 수당을 지급합니다."
+  },
+  {
+    "id": "p66",
+    "title": "대구 청년 축제 기획단",
+    "host": "대구청년문화재단",
+    "tags": [
+      "기획·아이디어",
+      "사회공헌·봉사"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-21",
+    "applyEnd": "2026-12-11",
+    "activityStart": "2027-01-08",
+    "activityEnd": "2027-04-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "봄 청년 축제 프로그램 기획",
+    "award": "",
+    "link": "https://example.com/notice/p66",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관",
+      "verifiedAt": "2026-09-15"
+    }
+  },
+  {
+    "id": "p67",
+    "title": "청년 정책 영상 공모전",
+    "host": "청년정책연구원",
+    "tags": [
+      "디자인·영상",
+      "사회공헌·봉사"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-25",
+    "applyEnd": "2027-01-05",
+    "activityStart": "2027-01-15",
+    "activityEnd": "2027-02-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·일반 청년",
+    "description": "청년 정책 홍보 1분 영상",
+    "award": "대상 100만 원",
+    "link": "https://example.com/notice/p67",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관",
+      "verifiedAt": "2026-09-01"
+    }
+  },
+  {
+    "id": "p68",
+    "title": "SNS 리뷰 부업 서포터즈",
+    "host": "리뷰플러스",
+    "tags": [
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-11-20",
+    "activityStart": "2026-11-22",
+    "activityEnd": "2026-12-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "누구나 지원 가능",
+    "description": "영화·상품 리뷰 작성 부업",
+    "award": "",
+    "link": "https://short.example/rv88",
+    "trust": {
+      "level": "caution",
+      "hostType": "미상",
+      "verifiedAt": "",
+      "verifiedBy": "공식 출처 확인 불가",
+      "officialDomain": "",
+      "channel": "텔레그램",
+      "contact": "텔레그램 팀방",
+      "pay": "리뷰당 수당",
+      "info": [
+        "이름",
+        "연락처",
+        "계좌번호"
+      ]
+    },
+    "rawText": "리뷰만 쓰면 하루 5만 원! 처음 3회는 바로 지급하고, 이후 미션은 포인트 충전을 위해 미션금을 먼저 입금하시면 수익금과 함께 돌려드립니다. 팀방은 텔레그램으로 안내합니다."
+  },
+  {
+    "id": "p69",
+    "title": "모바일 개통 홍보 알바",
+    "host": "모바일나라",
+    "tags": [
+      "마케팅·홍보"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-12",
+    "applyEnd": "2026-11-26",
+    "activityStart": "2026-11-27",
+    "activityEnd": "2026-12-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "누구나",
+    "description": "휴대폰 개통 홍보",
+    "award": "",
+    "link": "https://example.com/notice/p69",
+    "trust": {
+      "level": "caution",
+      "hostType": "미상",
+      "verifiedAt": "",
+      "verifiedBy": "공식 출처 확인 불가",
+      "officialDomain": "",
+      "channel": "오픈채팅",
+      "contact": "오픈채팅",
+      "pay": "대당 20만 원 즉시 지급",
+      "info": [
+        "이름",
+        "연락처",
+        "신분증 사본"
+      ]
+    },
+    "rawText": "본인 명의로 휴대폰 2대만 개통해 주시면 대당 20만 원 즉시 지급! 요금은 저희가 처리합니다. 신분증 사본만 보내 주세요. 오픈채팅으로 문의."
+  },
+  {
+    "id": "p70",
+    "title": "물류 단기 배송 서포터즈",
+    "host": "퀵플렉스",
+    "tags": [
+      "서포터즈·기자단"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-13",
+    "applyEnd": "2026-11-25",
+    "activityStart": "2026-11-26",
+    "activityEnd": "2026-12-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "면접 없음",
+    "description": "지정 장소 간 물건 배송",
+    "award": "",
+    "link": "https://example.com/notice/p70",
+    "trust": {
+      "level": "caution",
+      "hostType": "미상",
+      "verifiedAt": "",
+      "verifiedBy": "공식 출처 확인 불가",
+      "officialDomain": "",
+      "channel": "시그널",
+      "contact": "시그널",
+      "pay": "건당 15만 원"
+    },
+    "rawText": "지정된 장소에서 물건을 받아 다른 장소에 두기만 하면 건당 15만 원. 내용물은 확인하지 마세요. 면접 없이 바로 시작, 지시는 시그널로만 드립니다."
+  },
+  {
+    "id": "p71",
+    "title": "해외 고소득 상담 인턴 (동남아)",
+    "host": "글로리아트레이딩",
+    "tags": [
+      "글로벌·해외"
+    ],
+    "region": "해외",
+    "applyStart": "2026-11-08",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-12-05",
+    "activityEnd": "2027-06-05",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "경력 무관",
+    "description": "온라인 고객 상담(채팅)",
+    "award": "",
+    "link": "https://short.example/gl15",
+    "trust": {
+      "level": "caution",
+      "hostType": "미상",
+      "verifiedAt": "",
+      "verifiedBy": "공식 출처 확인 불가",
+      "officialDomain": "",
+      "channel": "인스타그램 DM",
+      "contact": "인스타그램 DM",
+      "pay": "월 1,500만 원 이상 보장",
+      "info": [
+        "이름",
+        "연락처",
+        "여권 사본"
+      ]
+    },
+    "rawText": "월 1,500만 원 이상 보장! 경력 무관, 비자 없이 출국 가능, 항공권·숙소 제공. 업무는 온라인 고객 상담(채팅)이며 여권은 입국 후 회사가 일괄 보관합니다. DM으로 바로 지원."
+  },
+  {
+    "id": "p72",
+    "title": "고수익 재택 송금 대행 알바",
+    "host": "글로벌페이먼츠",
+    "tags": [
+      "금융·경제"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-11",
+    "applyEnd": "2026-11-24",
+    "activityStart": "2026-11-25",
+    "activityEnd": "2026-12-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "초보 가능",
+    "description": "해외 결제 대금 송금 대행",
+    "award": "",
+    "link": "https://example.com/notice/p72",
+    "trust": {
+      "level": "caution",
+      "hostType": "미상",
+      "verifiedAt": "",
+      "verifiedBy": "공식 출처 확인 불가",
+      "officialDomain": "",
+      "channel": "카톡 ID",
+      "contact": "카톡 ID",
+      "pay": "일당 30만 원 당일지급",
+      "info": [
+        "이름",
+        "연락처",
+        "체크카드",
+        "통장 사본"
+      ]
+    },
+    "rawText": "재택으로 간단한 송금 업무, 일당 30만 원 당일지급! 본인 계좌로 들어온 돈을 지정 계좌로 이체만 하면 됩니다. 체크카드와 통장 사본을 보내 주세요. 카톡 ID로 지원."
+  },
+  {
+    "id": "p73",
+    "title": "가을 독서 문화 서포터즈",
+    "host": "대구도서관협의회",
+    "tags": [
+      "서포터즈·기자단",
+      "사회공헌·봉사"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-10-01",
+    "applyEnd": "2026-11-05",
+    "activityStart": "2026-11-10",
+    "activityEnd": "2026-12-20",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "도서관 독서 행사 운영과 홍보",
+    "award": "우수 서포터즈 표창",
+    "link": "https://example.com/notice/p73",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p74",
+    "title": "경북 청년 문화기획단",
+    "host": "경북문화재단",
+    "tags": [
+      "기획·아이디어"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-10-10",
+    "applyEnd": "2026-11-08",
+    "activityStart": "2026-11-15",
+    "activityEnd": "2027-01-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "지역 문화 행사 기획",
+    "award": "활동 인증서",
+    "link": "https://example.com/notice/p74",
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관"
+    }
+  },
+  {
+    "id": "p75",
+    "title": "MZ 금융 소비 리서치단",
+    "host": "우리미래은행",
+    "tags": [
+      "금융·경제",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-12-03",
+    "applyEnd": "2026-12-24",
+    "activityStart": "2027-01-07",
+    "activityEnd": "2027-03-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재학생",
+    "description": "청년 소비 습관 설문·인터뷰 리서치",
+    "award": "우수 리서처 장학금",
+    "link": "https://example.com/notice/p75",
+    "trust": {
+      "level": "verified",
+      "hostType": "기업",
+      "pay": "활동비 월 10만 원"
+    }
+  },
+  {
+    "id": "p76",
+    "title": "지역 상권 살리기 프로젝트",
+    "host": "상생마켓협회",
+    "tags": [
+      "창업",
+      "마케팅·홍보"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-24",
+    "applyEnd": "2026-12-14",
+    "activityStart": "2027-01-04",
+    "activityEnd": "2027-03-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생 3인 팀",
+    "description": "골목 상점과 함께 온라인 판매 전략 수립",
+    "award": "최우수팀 200만 원",
+    "link": "https://example.com/notice/p76",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p77",
+    "title": "청년 의료봉사 지원단",
+    "host": "메디나눔재단",
+    "tags": [
+      "사회공헌·봉사"
+    ],
+    "region": "전국",
+    "applyStart": "2026-12-01",
+    "applyEnd": "2026-12-31",
+    "activityStart": "2027-01-15",
+    "activityEnd": "2027-02-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "의약",
+      "자연"
+    ],
+    "eligibility": "의약·보건 계열 우대",
+    "description": "의료 취약 지역 건강 캠페인 보조",
+    "award": "",
+    "link": "https://example.com/notice/p77",
+    "trust": {
+      "level": "verified",
+      "hostType": "비영리"
+    }
+  },
+  {
+    "id": "p78",
+    "title": "갤럭시 대학생 서포터즈 7기 모집",
+    "host": "삼성전자",
+    "tags": [
+      "마케팅·홍보",
+      "서포터즈·기자단"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-11-30",
+    "activityEnd": "2026-11-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "국내 대학 재학생(휴학생·졸업예정자 가능), 2027년 군복무·교환학생 예정자 제외",
+    "description": "1년간 갤럭시 제품과 서비스를 알리는 마케팅 아이디어를 내고 숏폼·블로그 등 콘텐츠를 만들며 삼성 행사에 참여합니다.",
+    "award": "웰컴키트·신규 스마트폰, 월 활동비, 우수 활동자 시상",
+    "link": "https://samsungebiz.com/event/galaxycampus/gcsPromotion/galaxysupporters7",
+    "real": true,
+    "trust": {
+      "level": "verified",
+      "hostType": "대기업",
+      "verifiedAt": "2026-11-13",
+      "verifiedBy": "주최 공식 운영·접수 사이트 공지 대조",
+      "officialDomain": "samsungebiz.com",
+      "channel": "이메일 접수 (지원서 PDF + 포트폴리오)",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p79",
+    "title": "제2기 청년홍보대사 모집",
+    "host": "한국건설기술인협회",
+    "tags": [
+      "서포터즈·기자단",
+      "디자인·영상"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-11",
+    "applyEnd": "2026-12-07",
+    "activityStart": "2027-01-13",
+    "activityEnd": "2027-12-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "만 18~29세 대학생·대학원생, 디자인·영상 편집 가능자, 개인 SNS 운영자",
+    "description": "건설산업을 주제로 SNS용 홍보 콘텐츠를 기획·제작하고 교육·현장 견학에 참여합니다.",
+    "award": "월 활동비, 위촉장·수료증, 우수 활동자 시상",
+    "link": "https://homenet.kocea.or.kr:1443/kocea/koc-kr/bbs/i-372/detail.do?pageIndex=1&ntt_sn=73111&searchCl1=&searchCondition=0&searchKeyword=",
+    "real": true,
+    "trust": {
+      "level": "verified",
+      "hostType": "재단·협회",
+      "verifiedAt": "2026-11-13",
+      "verifiedBy": "주최 공식 홈페이지 공지 대조",
+      "officialDomain": "homenet.kocea.or.kr",
+      "channel": "이메일 접수",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p80",
+    "title": "제19기 기상청 국민정책기자단 모집",
+    "host": "기상청",
+    "tags": [
+      "서포터즈·기자단",
+      "환경·ESG"
+    ],
+    "region": "전국",
+    "applyStart": "2026-10-26",
+    "applyEnd": "2026-11-19",
+    "activityStart": "2026-11-19",
+    "activityEnd": "2026-11-19",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "기상·기후에 관심 있는 만 18세 이상 국민 누구나",
+    "description": "텍스트·영상·사진 기자로 월 1~2회 기상청 정책과 날씨·기후 이야기를 취재해 블로그·SNS 콘텐츠로 만듭니다.",
+    "award": "원고료·취재 활동비, 정책현장 탐방, 수료증·우수기자 포상",
+    "link": "https://www.kma.go.kr/kma/news/notice.jsp?bid=gongzi&mode=view&num=1193948",
+    "real": true,
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관",
+      "verifiedAt": "2026-11-13",
+      "verifiedBy": "주최 공식 홈페이지 공지 대조",
+      "officialDomain": "www.kma.go.kr",
+      "channel": "이메일 접수",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p81",
+    "title": "제3회 매경 AI 광고 공모전",
+    "host": "매경미디어",
+    "tags": [
+      "디자인·영상",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-11-30",
+    "activityEnd": "2026-11-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "만 14세 이상 누구나(대학생·대학원생은 학생부)",
+    "description": "브랜드 과제를 골라 생성형 AI로 30초 영상광고나 숏폼 광고를 만들어 출품합니다.",
+    "award": "총상금 5,300만원(종합 대상 500만원)",
+    "link": "https://aimk.ai",
+    "real": true,
+    "trust": {
+      "level": "verified",
+      "hostType": "언론사",
+      "verifiedAt": "2026-11-13",
+      "verifiedBy": "주최 공식 운영·접수 사이트 공지 대조",
+      "officialDomain": "aimk.ai",
+      "channel": "공식 사이트 접수하기(구글폼)",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p82",
+    "title": "2026 대경권 캠퍼스 IR 챔피언십",
+    "host": "(주)포항연합기술지주",
+    "tags": [
+      "창업"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-10-15",
+    "applyEnd": "2026-11-13",
+    "activityStart": "2026-11-13",
+    "activityEnd": "2026-11-13",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대구·경북 소재 대학(전문대 포함) 재학생 또는 졸업 3년 이내, 팀원 전원 해당",
+    "description": "대학생 창업팀이 사업 아이템으로 IR 피칭에 도전하고 투자 연계 기회를 얻습니다.",
+    "award": "총상금 2,500만원(10팀), 투자 연계",
+    "link": "https://dgcic.co.kr",
+    "real": true,
+    "trust": {
+      "level": "verified",
+      "hostType": "기타",
+      "verifiedAt": "2026-11-13",
+      "verifiedBy": "주최 공식 운영·접수 사이트 공지 대조",
+      "officialDomain": "dgcic.co.kr",
+      "channel": "공식 사이트 온라인 신청",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p83",
+    "title": "사회보장 데이터 활용 AI 혁신 아이디어 경진대회",
+    "host": "대구가톨릭대학교·한국사회보장정보원",
+    "tags": [
+      "IT·개발",
+      "기획·아이디어"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-10-21",
+    "applyEnd": "2026-11-20",
+    "activityStart": "2026-12-03",
+    "activityEnd": "2026-12-03",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "전 국민 누구나, 개인 또는 팀",
+    "description": "공공 사회보장 데이터와 AI를 활용해 복지 서비스나 행정을 개선할 아이디어 제안서를 냅니다.",
+    "award": "대상 500만원(보건복지부 장관상) 등 16팀",
+    "link": "https://wma.co.kr/ax",
+    "real": true,
+    "trust": {
+      "level": "verified",
+      "hostType": "대학",
+      "verifiedAt": "2026-11-13",
+      "verifiedBy": "주최 공식 운영·접수 사이트 공지 대조",
+      "officialDomain": "wma.co.kr",
+      "channel": "이메일 접수",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p84",
+    "title": "쉽고 바른 ICT 공공언어 웹툰 공모전",
+    "host": "문화체육관광부(운영: 동아대학교 국어문화원)",
+    "tags": [
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-29",
+    "activityStart": "2026-11-29",
+    "activityEnd": "2026-11-29",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "시민 누구나(개인 또는 팀당 1작품)",
+    "description": "'할루시네이션'의 대체어 '정보 왜곡 현상'을 주제로 8컷 이내 한 장짜리 웹툰을 그립니다.",
+    "award": "으뜸상 20만원 등 6명",
+    "link": "https://korea.donga.ac.kr/korea/CMS/Board/Board.do?mCode=MN032&mode=view&mgr_seq=1002&board_seq=8520208",
+    "real": true,
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관",
+      "verifiedAt": "2026-11-13",
+      "verifiedBy": "주최 공식 운영·접수 사이트 공지 대조",
+      "officialDomain": "korea.donga.ac.kr",
+      "channel": "이메일 접수",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p85",
+    "title": "난치병 아동의 소원천사, 42기 위시엔젤 모집",
+    "host": "메이크어위시 코리아",
+    "tags": [
+      "사회공헌·봉사"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-22",
+    "activityStart": "2027-01-07",
+    "activityEnd": "2027-03-27",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "국내외 대학(원) 재학생 또는 휴학생, 개인 지원",
+    "description": "3~4명이 한 팀이 되어 난치병 아동 한 명을 맡아 그 아이의 소원을 기획하고 이뤄 줍니다.",
+    "award": "팀별 활동비, 우수팀 시상, 활동인증서",
+    "link": "https://www.wish.or.kr/html/sub01/sub01_010601.php?bbsCode=notice20&vType=view&idx=559",
+    "real": true,
+    "trust": {
+      "level": "verified",
+      "hostType": "재단·협회",
+      "verifiedAt": "2026-11-13",
+      "verifiedBy": "주최 공식 홈페이지 공지 대조",
+      "officialDomain": "www.wish.or.kr",
+      "channel": "공식 홈페이지 온라인 접수",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p86",
+    "title": "2026 서울관광 프롬프톤 참가자 모집",
+    "host": "서울관광재단",
+    "tags": [
+      "IT·개발",
+      "글로벌·해외"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-29",
+    "activityStart": "2026-12-11",
+    "activityEnd": "2026-12-12",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "시민·청년·개발자 등, 1~3인 팀(외국인 가능)",
+    "description": "서울관광플라자에서 24시간 동안 외래 관광객용 AI 컨시어지나 관광 데이터 기반 서비스를 만듭니다.",
+    "award": "총 1,400만원(최우수 500만원)",
+    "link": "https://sto.or.kr/unitrcrit/AI%ED%98%81%EC%8B%A0%ED%8C%80-2026-%EC%84%9C%EC%9A%B8%EA%B4%80%EA%B4%91-%ED%94%84%EB%A1%AC%ED%94%84%ED%86%A4-%EC%B0%B8%EA%B0%80%EC%9E%90-%EB%AA%A8%EC%A7%91-%EA%B3%B5%EA%B3%A0-119~1129_/16809",
+    "real": true,
+    "trust": {
+      "level": "verified",
+      "hostType": "재단·협회",
+      "verifiedAt": "2026-11-13",
+      "verifiedBy": "주최 공식 홈페이지 공지 대조",
+      "officialDomain": "sto.or.kr",
+      "channel": "공식 신청 사이트 작성 후 이메일 접수",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p87",
+    "title": "2026 개인정보 보호 숏폼 콘텐츠 공모전",
+    "host": "개인정보보호위원회",
+    "tags": [
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-11",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-11-30",
+    "activityEnd": "2026-11-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대한민국 국민 누구나, 개인 또는 팀",
+    "description": "내 개인정보를 지키는 꿀팁을 주제로 60초 이내 숏폼 영상을 만듭니다(AI 도구 사용 가능).",
+    "award": "최우수 100만원 상당 등 8명",
+    "link": "https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS061&mCode=C010010000&nttId=12625",
+    "real": true,
+    "trust": {
+      "level": "verified",
+      "hostType": "공공기관",
+      "verifiedAt": "2026-11-13",
+      "verifiedBy": "주최 공식 홈페이지 공지 대조",
+      "officialDomain": "pipc.go.kr",
+      "channel": "이메일 접수",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p88",
+    "title": "농심천심 대학(원)생 논문 공모전",
+    "host": "농업협동조합중앙회",
+    "tags": [
+      "금융·경제",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2027-02-22",
+    "applyEnd": "2027-02-26",
+    "activityStart": "2027-02-26",
+    "activityEnd": "2027-02-26",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학·대학원 재학생 및 휴학생(전공 무관), 개인 또는 3인 이내 팀",
+    "description": "농업·농촌이나 국민경제에서 농협이 하는 역할을 주제로 A4 15~20쪽 논문을 씁니다.",
+    "award": "총상금 2천만원(12편)",
+    "link": "https://www.nonghyup.com/introduce/research/researchPaperCompetition.do",
+    "real": true,
+    "trust": {
+      "level": "verified",
+      "hostType": "재단·협회",
+      "verifiedAt": "2026-11-13",
+      "verifiedBy": "주최 공식 홈페이지 공지 대조",
+      "officialDomain": "www.nonghyup.com",
+      "channel": "이메일 접수",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p89",
+    "title": "식품의약품안전처 제15기 누리소통기자단 모집",
+    "host": "식품의약품안전처",
+    "tags": [
+      "서포터즈·기자단"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-03",
+    "applyEnd": "2026-11-25",
+    "activityStart": "2026-11-25",
+    "activityEnd": "2026-11-25",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "식·의약 분야에 관심 있는 만 18세 이상 국민",
+    "description": "식품·의약품·화장품 등 생활 속 안전 정보를 카드뉴스와 영상으로 만들어 알립니다.",
+    "award": "원고료·우수기자 지원비, 수료증",
+    "link": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112136",
+    "real": true,
+    "trust": {
+      "level": "check",
+      "hostType": "공공기관",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트에서 확인 · 주최 공식 공지는 아직 대조하지 못했어요",
+      "officialDomain": "",
+      "channel": "네이버폼 접수",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p90",
+    "title": "일본 지역 관광 아이디어톤",
+    "host": "토마토들",
+    "tags": [
+      "기획·아이디어",
+      "글로벌·해외"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-13",
+    "applyEnd": "2026-11-22",
+    "activityStart": "2026-11-27",
+    "activityEnd": "2026-11-27",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "한·일 대학생",
+    "description": "한일 대학생 관광 브랜딩·홍보 기획",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/1a7d0f5c-d3f0-4635-bf73-93c93efbfdc4",
+    "real": true,
+    "src": "research100",
+    "srcId": "P001",
+    "place": "서울 종로구(광화문 CKL)",
+    "checkNote": "11/27 본 행사일. 신청·활동 일정 구분 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p91",
+    "title": "K-Petro 대국민 혁신 아이디어",
+    "host": "한국석유관리원",
+    "tags": [
+      "기획·아이디어",
+      "환경·ESG"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-27",
+    "activityStart": "2026-11-27",
+    "activityEnd": "2026-11-27",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대한민국 국민 누구나",
+    "description": "공공서비스·친환경·AI 데이터 혁신 제안",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/b77c01e0-1512-49aa-9860-f002b27487d2",
+    "real": true,
+    "src": "research100",
+    "srcId": "P002",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p92",
+    "title": "제2회 잠실 미디어아트 공모전",
+    "host": "서울시설공단",
+    "tags": [
+      "디자인·영상",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-10-26",
+    "applyEnd": "2026-11-27",
+    "activityStart": "2026-11-27",
+    "activityEnd": "2026-11-27",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생 등 공모 자격 충족자",
+    "description": "잠실 역사와 문화를 주제로 한 미디어아트",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/f43b2d0c-b152-4ac1-a6a2-541988ea2fdd",
+    "real": true,
+    "src": "research100",
+    "srcId": "P003",
+    "place": "서울 송파구",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p93",
+    "title": "사장님을 위한 금융 아이디어 공모전",
+    "host": "케이뱅크·카카오뱅크",
+    "tags": [
+      "금융·경제",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-09-28",
+    "applyEnd": "2026-11-16",
+    "activityStart": "2026-11-16",
+    "activityEnd": "2026-11-16",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생",
+    "description": "소상공인 금융서비스 개선 아이디어",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/227ccd79-f7f1-40ac-b637-807d4dcc2ae2",
+    "real": true,
+    "src": "research100",
+    "srcId": "P004",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p94",
+    "title": "성평등 AI 벤치마크 챌린지",
+    "host": "성평등가족부",
+    "tags": [
+      "IT·개발",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-02",
+    "applyEnd": "2026-11-20",
+    "activityStart": "2026-11-20",
+    "activityEnd": "2026-11-20",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "제한 없음",
+    "description": "성평등 관점의 AI 평가·벤치마크",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/a49097de-c911-44ad-b431-7139180a13fa",
+    "real": true,
+    "src": "research100",
+    "srcId": "P005",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p95",
+    "title": "공공데이터 활용 경진대회",
+    "host": "한국체육산업개발",
+    "tags": [
+      "IT·개발",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-02",
+    "applyEnd": "2026-12-01",
+    "activityStart": "2026-12-01",
+    "activityEnd": "2026-12-01",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "전 국민",
+    "description": "공공데이터를 활용한 아이디어·서비스 발굴",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/92b3066a-6c81-4a58-a8de-09a90b6c0737",
+    "real": true,
+    "src": "research100",
+    "srcId": "P006",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p96",
+    "title": "내가 좋아하는 한 글 3",
+    "host": "산돌구름",
+    "tags": [
+      "디자인·영상",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-03",
+    "applyEnd": "2026-12-14",
+    "activityStart": "2026-12-14",
+    "activityEnd": "2026-12-14",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "산돌구름 회원 등 공고상 신청 가능자",
+    "description": "한글 한 글자 레터링 디자인",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/9be87c0b-e77e-40d4-9655-73585f82ba12",
+    "real": true,
+    "src": "research100",
+    "srcId": "P007",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p97",
+    "title": "2027 O'PEN 스토리텔러 공모전",
+    "host": "CJ ENM",
+    "tags": [
+      "기획·아이디어",
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2027-01-04",
+    "applyEnd": "2027-01-18",
+    "activityStart": "2027-01-18",
+    "activityEnd": "2027-01-18",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "스토리텔러 공고상 지원 가능자",
+    "description": "드라마 등 스토리 콘텐츠 창작",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/e0ffc848-81fc-4544-9f89-05b2c2a8f024",
+    "real": true,
+    "src": "research100",
+    "srcId": "P008",
+    "place": "전국",
+    "checkNote": "2026-11-13 현재 접수 개시 전 / 활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p98",
+    "title": "제1회 Daum AI 숏드라마 시나리오",
+    "host": "Daum",
+    "tags": [
+      "디자인·영상",
+      "IT·개발"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-05",
+    "applyEnd": "2026-11-26",
+    "activityStart": "2026-11-26",
+    "activityEnd": "2026-11-26",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·성인 등 공모 기준 충족자",
+    "description": "AI 숏드라마 시나리오 기획·창작",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/7ff4fc89-0d14-4cd6-a44e-38df9d637b37",
+    "real": true,
+    "src": "research100",
+    "srcId": "P009",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p99",
+    "title": "내가 소개하는 서울 숏폼",
+    "host": "서울특별시",
+    "tags": [
+      "디자인·영상",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-27",
+    "activityStart": "2026-11-27",
+    "activityEnd": "2026-11-27",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "제한 없음",
+    "description": "서울의 매력을 알리는 짧은 영상 제작",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/53c930e6-a112-4238-b038-9fba00e3932e",
+    "real": true,
+    "src": "research100",
+    "srcId": "P010",
+    "place": "서울 소재 주제 / 전국 접수",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p100",
+    "title": "귀뚜라미 AI 숏폼 영상 챌린지",
+    "host": "귀뚜라미그룹",
+    "tags": [
+      "디자인·영상",
+      "IT·개발"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-11",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-11-30",
+    "activityEnd": "2026-11-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·성인 등",
+    "description": "생성형 AI 기반 브랜드 영상 콘텐츠",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/b9e3cbd4-40bc-4628-a1a3-414a4a80f73a",
+    "real": true,
+    "src": "research100",
+    "srcId": "P011",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p101",
+    "title": "학생회 아이디어톤",
+    "host": "토마토들",
+    "tags": [
+      "기획·아이디어",
+      "사회공헌·봉사"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-06",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-11-15",
+    "activityEnd": "2026-11-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생",
+    "description": "대학생 캠퍼스·학생회 관련 아이디어 기획",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/8d7676a2-b38e-4ebd-ab5d-bf61e1bc4446",
+    "real": true,
+    "src": "research100",
+    "srcId": "P012",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p102",
+    "title": "제36회 시장경제칼럼 공모전",
+    "host": "자유기업원",
+    "tags": [
+      "금융·경제",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-18",
+    "activityStart": "2026-11-18",
+    "activityEnd": "2026-11-18",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "누구나",
+    "description": "경제 관련 칼럼 작성",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/c0e86259-dea2-41c2-a46a-d304c1c937dd",
+    "real": true,
+    "src": "research100",
+    "srcId": "P013",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p104",
+    "title": "제6회 인천공항 여행 공모전",
+    "host": "인천국제공항공사",
+    "tags": [
+      "기획·아이디어",
+      "글로벌·해외"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-10-26",
+    "applyEnd": "2026-11-29",
+    "activityStart": "2026-11-29",
+    "activityEnd": "2026-11-29",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "국내외 누구나",
+    "description": "새로운 한국 여행 콘텐츠·아이디어 제안",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/24d4c8c0-fb6a-4eaa-91e3-51538eacd253",
+    "real": true,
+    "src": "research100",
+    "srcId": "P015",
+    "place": "인천국제공항 관련 / 전국·해외 접수",
+    "checkNote": "모집 페이지 헤더 10/29·본문 10/26로 시작일 불일치. 본문 기준 / 활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p105",
+    "title": "현대모비스 50주년 굿즈 아이디어",
+    "host": "현대모비스",
+    "tags": [
+      "디자인·영상",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-10-22",
+    "applyEnd": "2026-11-18",
+    "activityStart": "2026-11-18",
+    "activityEnd": "2026-11-18",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대한민국 국민 누구나",
+    "description": "브랜드 기념 굿즈 기획·디자인",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/f9718bca-60bf-40ae-a520-a04c157ad201",
+    "real": true,
+    "src": "research100",
+    "srcId": "P016",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p106",
+    "title": "1인가구 건강식생활 실천 캠페인",
+    "host": "한국건강증진개발원",
+    "tags": [
+      "사회공헌·봉사",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-09-14",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-11-15",
+    "activityEnd": "2026-11-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·직장인·일반인 등",
+    "description": "과일·채소 구매 및 식생활 실천 인증",
+    "award": "온누리상품권 등 참여 혜택",
+    "link": "https://www.tomatodle.com/contest/1e4149ad-81e1-4c7a-ae1f-bd6fc4ce8580",
+    "real": true,
+    "src": "research100",
+    "srcId": "P017",
+    "place": "전국",
+    "checkNote": "조기 종료 가능성 원문 확인 / 활동·교육 기간 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p107",
+    "title": "제19회 서울영상광고제 Young Creative Awards",
+    "host": "서울영상광고제",
+    "tags": [
+      "디자인·영상",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-10-14",
+    "applyEnd": "2026-11-19",
+    "activityStart": "2026-11-19",
+    "activityEnd": "2026-11-19",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·대학원생·휴학생 등",
+    "description": "청년·학생 대상 영상광고 창작",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/a66bba01-2e3b-4241-a63c-418408945329",
+    "real": true,
+    "src": "research100",
+    "srcId": "P018",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p108",
+    "title": "2026 MTN 중소기업 광고공모전",
+    "host": "MTN",
+    "tags": [
+      "마케팅·홍보",
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-02",
+    "applyEnd": "2026-11-13",
+    "activityStart": "2026-11-13",
+    "activityEnd": "2026-11-13",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생 등",
+    "description": "중소기업 광고 콘텐츠 기획·제작",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/0ce6c43a-04da-4cf6-9558-c9c4b92e9534",
+    "real": true,
+    "src": "research100",
+    "srcId": "P019",
+    "place": "전국",
+    "checkNote": "11/13 접수 마감·11/20 작품 제출 마감 별도 / 활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p109",
+    "title": "산림복지 국민제안 공모전",
+    "host": "한국산림복지진흥원",
+    "tags": [
+      "환경·ESG",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-30",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-11-30",
+    "activityEnd": "2026-11-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "",
+    "description": "산림복지 정책과 서비스 개선 제안",
+    "award": "",
+    "link": "https://www.tomatodle.com/contest/e67735bc-ec57-404f-9d3f-f5eab5417640",
+    "real": true,
+    "src": "research100",
+    "srcId": "P020",
+    "place": "전국",
+    "checkNote": "주최기관 공지사항 2026-11-12 게시 확인. 접수 시작일·상세 자격은 첨부 공고 확인 필요. 기존 개별 링크 접속 오류 / 활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p110",
+    "title": "깡우동 깡크루 2기",
+    "host": "깡우동",
+    "tags": [
+      "마케팅·홍보",
+      "서포터즈·기자단"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-22",
+    "activityStart": "2026-11-22",
+    "activityEnd": "2026-11-22",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "푸드 콘텐츠 제작 가능한 SNS 사용자",
+    "description": "매장 리뷰·푸드 숏폼 제작",
+    "award": "활동비·제품 지원 등(공고 확인)",
+    "link": "https://www.tomatodle.com/activity/5332ff5d-b228-4d4d-a84f-8ff883579cdb",
+    "real": true,
+    "src": "research100",
+    "srcId": "P021",
+    "place": "전국 매장",
+    "checkNote": "서포터즈 활동기간 미확인 / 활동·교육 기간 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p111",
+    "title": "남이섬 아임나미 서포터즈",
+    "host": "남이섬",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-11",
+    "applyEnd": "2026-11-25",
+    "activityStart": "2026-11-25",
+    "activityEnd": "2026-11-25",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생",
+    "description": "세계책나라축제 홍보·콘텐츠 제작",
+    "award": "",
+    "link": "https://www.tomatodle.com/activity/f87c2dc8-ea32-45fd-976d-b90288a15503",
+    "real": true,
+    "src": "research100",
+    "srcId": "P022",
+    "place": "강원 춘천(남이섬)",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p112",
+    "title": "MOWI 연어 서포터즈 3차",
+    "host": "모위코리아",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-11-16",
+    "activityStart": "2026-11-18",
+    "activityEnd": "2026-12-11",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "공고상 제한 없음",
+    "description": "식품 브랜드 체험 및 홍보",
+    "award": "",
+    "link": "https://www.tomatodle.com/activity/f5a0e8f2-3069-4b74-9edd-4b5ff284b685",
+    "real": true,
+    "src": "research100",
+    "srcId": "P023",
+    "place": "온라인(전국)",
+    "checkNote": "시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p113",
+    "title": "라움 앰배서더 3기",
+    "host": "라움",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-16",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-11-25",
+    "activityEnd": "2027-03-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "만 19세 이상 직장인·프리랜서·학생 등, 개인 SNS 운영자",
+    "description": "브랜드 앰배서더 활동",
+    "award": "공연·행사 초청, 웰컴 기프트, 우수 활동자 어워드",
+    "link": "https://linkareer.com/activity/361486",
+    "real": true,
+    "src": "research100",
+    "srcId": "P024",
+    "place": "서울 강남구(라움아트센터)",
+    "checkNote": "플랫폼 표면 모집 시작 11/02, 상세 본문 10/16. 본문 기준",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p114",
+    "title": "키자니아 온라인 서포터즈",
+    "host": "키자니아",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-02",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-11-15",
+    "activityEnd": "2026-11-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·성인",
+    "description": "키자니아 홍보·온라인 콘텐츠",
+    "award": "",
+    "link": "https://www.tomatodle.com/activity/4feec41f-ec1d-4247-ade7-0c2a9fcc3993",
+    "real": true,
+    "src": "research100",
+    "srcId": "P025",
+    "place": "서울·부산",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p115",
+    "title": "The Sheerit 기자단",
+    "host": "The Sheerit",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-03",
+    "applyEnd": "2026-11-20",
+    "activityStart": "2026-11-20",
+    "activityEnd": "2026-11-20",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "학생·일반인",
+    "description": "기사 작성·콘텐츠 취재",
+    "award": "",
+    "link": "https://www.tomatodle.com/activity/b464c5fc-8dac-4f33-97bd-875ea09e0608",
+    "real": true,
+    "src": "research100",
+    "srcId": "P026",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p117",
+    "title": "더스타 매거진 에디터 3기",
+    "host": "더스타미디어",
+    "tags": [
+      "서포터즈·기자단",
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-05",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-11-17",
+    "activityEnd": "2027-02-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생",
+    "description": "연예·문화·매거진 콘텐츠 제작",
+    "award": "",
+    "link": "https://www.tomatodle.com/activity/f54505af-7f44-43de-be2d-25f61ed20ec6",
+    "real": true,
+    "src": "research100",
+    "srcId": "P028",
+    "place": "전국",
+    "checkNote": "시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p118",
+    "title": "글나라 서포터즈 2기",
+    "host": "한국독서문화재단",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-06",
+    "applyEnd": "2026-11-28",
+    "activityStart": "2026-11-28",
+    "activityEnd": "2026-11-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "학생·일반인",
+    "description": "독서문화 홍보 및 독서 콘텐츠",
+    "award": "",
+    "link": "https://www.tomatodle.com/activity/35244b43-2b17-44b9-8936-733f70543523",
+    "real": true,
+    "src": "research100",
+    "srcId": "P029",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p119",
+    "title": "24/7series 크리에이터 크루",
+    "host": "코오롱FnC",
+    "tags": [
+      "마케팅·홍보",
+      "서포터즈·기자단"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-11-16",
+    "activityEnd": "2027-01-03",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "여성 크리에이터",
+    "description": "패션 브랜드 콘텐츠 제작",
+    "award": "",
+    "link": "https://www.tomatodle.com/activity/b8083934-10ec-4893-9cc3-6ffcf36798df",
+    "real": true,
+    "src": "research100",
+    "srcId": "P030",
+    "place": "전국(브랜드 관련 현장 방문 가능)",
+    "checkNote": "지원 자격 성별 제한 원문 확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p121",
+    "title": "Super Rookie Challenge 18",
+    "host": "셰르파뮤직",
+    "tags": [
+      "마케팅·홍보",
+      "서포터즈·기자단"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-02",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-12-01",
+    "activityEnd": "2027-05-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·청년 등 음악·공연 관심자",
+    "description": "음악·아티스트 관련 홍보 활동",
+    "award": "",
+    "link": "https://www.tomatodle.com/activity/02547d67-d55b-46d5-ad7b-557790e4c61d",
+    "real": true,
+    "src": "research100",
+    "srcId": "P032",
+    "place": "서울 마포구 등",
+    "checkNote": "시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p122",
+    "title": "금융영업캠퍼스 5기",
+    "host": "한화생명금융서비스",
+    "tags": [
+      "금융·경제",
+      "서포터즈·기자단"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-31",
+    "applyEnd": "2026-11-24",
+    "activityStart": "2026-11-28",
+    "activityEnd": "2026-11-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 고학년·졸업생·취업준비생 등",
+    "description": "금융영업 직무교육·멘토링",
+    "award": "",
+    "link": "https://linkareer.com/activity/361129",
+    "real": true,
+    "src": "research100",
+    "srcId": "P033",
+    "place": "수도권(교육장 공고 참조)",
+    "checkNote": "플랫폼 헤더 11/26, 본문 서류 접수 11/24 23:00로 상충; 서류 접수 마감 11/24 반영 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p123",
+    "title": "에버랜드 마케터스 10기",
+    "host": "삼성물산",
+    "tags": [
+      "마케팅·홍보",
+      "서포터즈·기자단"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-30",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-11-15",
+    "activityEnd": "2026-11-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "수도권 소재 대학생",
+    "description": "테마파크 마케팅 프로젝트·현직자 멘토링",
+    "award": "월별 활동비·우수 활동 시상",
+    "link": "https://linkareer.com/activity/360875",
+    "real": true,
+    "src": "research100",
+    "srcId": "P034",
+    "place": "경기 용인(에버랜드)·수도권",
+    "checkNote": "활동기간 2026-12~2027-11. 일자는 월 범위 표시",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p124",
+    "title": "2027 UN 청소년 대표단 10기",
+    "host": "푸른나무재단",
+    "tags": [
+      "글로벌·해외",
+      "사회공헌·봉사"
+    ],
+    "region": "전국",
+    "applyStart": "2026-10-28",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2027-01-02",
+    "activityEnd": "2027-02-20",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "13~24세 청소년·청년",
+    "description": "UN 관련 국제교류·대표단 활동",
+    "award": "",
+    "link": "https://www.tomatodle.com/activity/eaeb778a-86af-403d-8a40-94dfeb184da7",
+    "real": true,
+    "src": "research100",
+    "srcId": "P035",
+    "place": "국내·미국 뉴욕",
+    "checkNote": "일반 참가비 약 950만원 명시, 장학 선발 가능. 뉴욕 일정 2/1~2/9. / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p125",
+    "title": "AI 루키 캠프 3기 멘토",
+    "host": "카카오",
+    "tags": [
+      "사회공헌·봉사",
+      "IT·개발"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-20",
+    "activityStart": "2026-12-17",
+    "activityEnd": "2027-01-22",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "사전연수와 2027년 1월 2차례 합숙 캠프 모두 참석 가능자(AI·SW·전자공학 등 우대)",
+    "description": "청소년 AI 캠프 멘토링",
+    "award": "활동비 지급·캠프 숙식 제공(교통비 별도)",
+    "link": "https://www.superookie.com/activities/6af3cb081dd6317755418756",
+    "real": true,
+    "src": "research100",
+    "srcId": "P036",
+    "place": "경기 용인 카카오 AI 캠퍼스",
+    "checkNote": "12/17 사전연수, 본 캠프 2027.1/12~15 및 1/19~22. 청소년 참가자 공고(11/18 마감)와 구분",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p126",
+    "title": "버츠비 버티즈 서포터즈",
+    "host": "버츠비",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-11-18",
+    "activityStart": "2026-11-18",
+    "activityEnd": "2026-11-18",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·일반인, SNS 활동자(상세 자격 공고 확인)",
+    "description": "뷰티·스킨케어 브랜드 콘텐츠",
+    "award": "활동비·제품 지원(지급 조건 공고 참조)",
+    "link": "https://linkareer.com/activity/363352",
+    "real": true,
+    "src": "research100",
+    "srcId": "P037",
+    "place": "전국",
+    "checkNote": "활동 기간 2026년 12월~2027년 1월. 일자는 월 범위 표시",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p127",
+    "title": "큐어소나 서포터즈 6기",
+    "host": "큐어소나",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-11",
+    "applyEnd": "2026-11-25",
+    "activityStart": "2026-11-30",
+    "activityEnd": "2027-01-25",
+    "grades": [
+      "졸업예정"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "뷰티 관심 대학생(휴학·수료·졸업예정·외국인 유학생 포함), 공개 인스타그램 필수",
+    "description": "브랜드 SNS 홍보 활동",
+    "award": "활동비·키트, 최우수 10만원·우수 5만원 상품권",
+    "link": "https://linkareer.com/activity/363393",
+    "real": true,
+    "src": "research100",
+    "srcId": "P038",
+    "place": "전국",
+    "checkNote": "원문 접근 불가: 모집 시작일·활동 기간 확인 필요",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p128",
+    "title": "맛있는 취미연구소 초코 찹쌀떡 만들기",
+    "host": "서울시립청소년드림센터",
+    "tags": [
+      "기획·아이디어"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-11-27",
+    "activityStart": "2026-11-27",
+    "activityEnd": "2026-11-27",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "17~24세 청소년 누구나",
+    "description": "디저트 만들기 체험·교류",
+    "award": "",
+    "link": "https://linkareer.com/activity/363432",
+    "real": true,
+    "src": "research100",
+    "srcId": "P039",
+    "place": "서울 양천구",
+    "checkNote": "무료·선착순 10명. 플랫폼 분류 대상 제한없음과 실제 17~24세 모집 조건 불일치 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p129",
+    "title": "학생기자단 2기 경제부",
+    "host": "화담일보",
+    "tags": [
+      "서포터즈·기자단",
+      "금융·경제"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-12",
+    "applyEnd": "2026-11-25",
+    "activityStart": "2026-12-01",
+    "activityEnd": "2027-05-31",
+    "grades": [
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학 재·휴학·졸업예정자 또는 졸업 후 3년 이내 취준생",
+    "description": "기업·금융·IT·산업 취재 기사 작성",
+    "award": "24건 이상 기사 게재 시 임명장·활동증명서, 우수자 포상",
+    "link": "https://linkareer.com/activity/363570",
+    "real": true,
+    "src": "research100",
+    "srcId": "P040",
+    "place": "전국",
+    "checkNote": "플랫폼 일부 표기 11/26 vs 본문 11/25 제출마감. 기존 11/25 유지",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p131",
+    "title": "이랜드크루즈 Z세대 서포터즈",
+    "host": "(주)이크루즈",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-12",
+    "applyEnd": "2026-11-20",
+    "activityStart": "2026-11-28",
+    "activityEnd": "2026-12-18",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생 및 Z세대·공개 개인 SNS 운영자",
+    "description": "크루즈·관광 서비스 홍보",
+    "award": "크루즈·디너 체험·활동 인증서·우수자 포상",
+    "link": "https://linkareer.com/activity/363681",
+    "real": true,
+    "src": "research100",
+    "srcId": "P042",
+    "place": "서울 한강(이랜드크루즈)",
+    "checkNote": "일부 플랫폼 접수 11/11~11/20, 주관사 공고 11/12~11/20: 11/12 기준",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p132",
+    "title": "유니버스 앰배서더 2기",
+    "host": "메가스터디교육(유니스터디)",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-13",
+    "applyEnd": "2026-11-27",
+    "activityStart": "2026-12-07",
+    "activityEnd": "2027-02-26",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "4년제 대학 재학생·휴학생 누구나",
+    "description": "대학생 교육 브랜드 홍보",
+    "award": "활동비·수료증·전공 강의 체험",
+    "link": "https://linkareer.com/activity/364074",
+    "real": true,
+    "src": "research100",
+    "srcId": "P043",
+    "place": "전국",
+    "checkNote": "12/7 온라인 발대식 필참. 이공계·AI 전공 가산점",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p133",
+    "title": "ThetaWave 앰배서더",
+    "host": "ThetaWaveai",
+    "tags": [
+      "서포터즈·기자단",
+      "IT·개발"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-09-09",
+    "applyEnd": "2026-12-31",
+    "activityStart": "2026-12-31",
+    "activityEnd": "2026-12-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생·휴학생 등 영상 콘텐츠 제작자",
+    "description": "학습·AI 생산성 관련 숏폼 제작",
+    "award": "영상 승인 건당 27,000원 등(지급 조건 공고 참조)",
+    "link": "https://www.univ20.com/ActivityCalendar/Detail/1970",
+    "real": true,
+    "src": "research100",
+    "srcId": "P044",
+    "place": "전국",
+    "checkNote": "활동 기간은 프로젝트별로 달라 고정 일정 미입력 / 활동·교육 기간 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p134",
+    "title": "2027 e수원뉴스 시민기자",
+    "host": "수원시청",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-12-08",
+    "activityStart": "2026-12-08",
+    "activityEnd": "2026-12-08",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "수원시 관련 정책·지역 취재 가능자(세부 자격 원문 확인)",
+    "description": "정책·지역행사 취재 및 기사 작성",
+    "award": "",
+    "link": "https://www.univ20.com/ActivityCalendar/Detail/2306",
+    "real": true,
+    "src": "research100",
+    "srcId": "P045",
+    "place": "경기 수원시",
+    "checkNote": "활동기간 2027년 전체. 일자는 월 범위 표시 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p135",
+    "title": "새싹 중랑 DX 3기 인턴10",
+    "host": "마이온컴퍼니",
+    "tags": [
+      "마케팅·홍보",
+      "IT·개발"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-04",
+    "applyEnd": "2026-12-01",
+    "activityStart": "2026-12-01",
+    "activityEnd": "2026-12-01",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "새싹 교육 참여 자격을 충족하는 청년(서울 거주 조건 등 확인)",
+    "description": "패션·이커머스 마케팅 프로젝트",
+    "award": "",
+    "link": "https://www.univ20.com/ActivityCalendar/Detail/2305",
+    "real": true,
+    "src": "research100",
+    "srcId": "P046",
+    "place": "서울 중랑구",
+    "checkNote": "교육·인턴십 기간은 월 범위. 자격 상세는 모집기관 확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p136",
+    "title": "일본 워홀 서포터즈 1기",
+    "host": "다락원",
+    "tags": [
+      "글로벌·해외",
+      "서포터즈·기자단"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-10-30",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-11-15",
+    "activityEnd": "2026-11-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "일본 워킹홀리데이 체류자 등 공고 기준 충족자",
+    "description": "일본 워킹홀리데이 경험 콘텐츠",
+    "award": "",
+    "link": "https://www.univ20.com/ActivityCalendar/Detail/2303",
+    "real": true,
+    "src": "research100",
+    "srcId": "P047",
+    "place": "일본·온라인",
+    "checkNote": "일반 대학생 누구나 지원 가능한 활동 아님. 활동기간 월 범위 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p137",
+    "title": "글로벌 영어 멘토 2기",
+    "host": "에피소든",
+    "tags": [
+      "글로벌·해외",
+      "사회공헌·봉사"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-10-07",
+    "applyEnd": "2026-12-07",
+    "activityStart": "2026-12-07",
+    "activityEnd": "2026-12-07",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생 등 영어·국제교류에 관심 있는 자",
+    "description": "외국인과 영어 소통·글로벌 멘토링",
+    "award": "",
+    "link": "https://www.univ20.com/ActivityCalendar/Detail/2217",
+    "real": true,
+    "src": "research100",
+    "srcId": "P048",
+    "place": "전국·온라인",
+    "checkNote": "활동기간 2026.10~12 월 범위 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p138",
+    "title": "대학생 멘토링 이음",
+    "host": "동대문구립 DDM청소년아지트",
+    "tags": [
+      "사회공헌·봉사",
+      "기획·아이디어"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-09-17",
+    "applyEnd": "2026-11-23",
+    "activityStart": "2026-11-23",
+    "activityEnd": "2026-11-23",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "동대문구 대학생·대학원생 등(개인 또는 2인 이상 팀)",
+    "description": "청소년 성장 지원 멘토링",
+    "award": "봉사시간·활동물품 지원",
+    "link": "https://www.all-con.co.kr/view/contest/542789",
+    "real": true,
+    "src": "research100",
+    "srcId": "P049",
+    "place": "서울 동대문구",
+    "checkNote": "활동기간 2026.09~12 월 범위. 상시 모집",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p139",
+    "title": "해외 한류언어문화캠프 2기",
+    "host": "UTA",
+    "tags": [
+      "글로벌·해외",
+      "마케팅·홍보"
+    ],
+    "region": "해외",
+    "applyStart": "2026-08-08",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-11-30",
+    "activityEnd": "2026-11-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "한류·해외교류에 관심 있는 대학생",
+    "description": "해외 한류문화교류 프로그램 기획·운영",
+    "award": "참가 수료증(비용·자부담 확인 필요)",
+    "link": "https://www.all-con.co.kr/view/contest/541018?device=pc",
+    "real": true,
+    "src": "research100",
+    "srcId": "P050",
+    "place": "아제르바이잔 등 해외(세부 일정 확인)",
+    "checkNote": "2027년 1월 캠프 예정. 세부 시작·종료일 미확정이므로 월 단위 표시",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p140",
+    "title": "대학생 서포터즈 1기",
+    "host": "한국문화교류사업단",
+    "tags": [
+      "글로벌·해외",
+      "서포터즈·기자단"
+    ],
+    "region": "전국",
+    "applyStart": "2026-06-02",
+    "applyEnd": "2026-12-31",
+    "activityStart": "2026-12-31",
+    "activityEnd": "2026-12-31",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "국내 대학(원) 재·휴학생, 외국어 의사소통 가능자 우대",
+    "description": "해외 캠퍼스 투어 인솔·통역",
+    "award": "1회 2시간 5만원 활동비, 수료증",
+    "link": "https://www.univ20.com/ActivityCalendar/Detail/1263",
+    "real": true,
+    "src": "research100",
+    "srcId": "P051",
+    "place": "전국(국제교류 캠퍼스 투어)",
+    "checkNote": "플랫폼 12/31 마감 vs 다른 공고 상시모집; 활동기간 2026.06~12 월 범위",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p141",
+    "title": "셔터브리티 8기",
+    "host": "CJ올리브영",
+    "tags": [
+      "서포터즈·기자단",
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-10-26",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2027-01-01",
+    "activityEnd": "2027-06-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "성인(미성년자 지원 불가), 프로필 공개·모집기간 내 셔터 게시물 1건 필수",
+    "description": "뷰티 크리에이터 콘텐츠·브랜드 협업",
+    "award": "활동비 월 최대 15만원·쿠폰·기프트·협업 기회",
+    "link": "https://www.oliveyoung.co.kr/store/planshop/getPlanShopDetail.do?dispCatNo=500000100019AZO&t_banner_name=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81+%EC%85%94%ED%84%B0%EB%B8%8C%EB%A6%AC%ED%8B%B0+8%EA%B8%B0+%EB%AA%A8%EC%A7%91_%EC%9D%B4%EC%84%A0%EB%AF%BC&t_click=%EB%A9%94%EC%9D%B8%EB%A1%A4%EB%A7%81%EB%B0%B0%EB%84%88&t_number=3&t_page=%ED%99%88&trackingCd=Home_Planshop1_3_PROD",
+    "real": true,
+    "src": "research100",
+    "srcId": "P052",
+    "place": "전국",
+    "checkNote": "공식 모집 페이지. 모집인원 최대 300명",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p142",
+    "title": "아주경제 국방방산포럼 서포터즈",
+    "host": "아주경제",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-11-18",
+    "activityStart": "2026-11-20",
+    "activityEnd": "2026-11-20",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학(원) 재·휴학생·졸업생 등 방산 분야 관심자 누구나",
+    "description": "방산 포럼 현장 참가·행사 홍보",
+    "award": "활동 수료증",
+    "link": "https://linkareer.com/activity/363112",
+    "real": true,
+    "src": "research100",
+    "srcId": "P053",
+    "place": "서울 용산구",
+    "checkNote": "11/20 08:40~11:40 행사, 활동 09:00~12:00 필참, 30명 선착순",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p143",
+    "title": "컴투스 멘토링스쿨 4기",
+    "host": "컴투스",
+    "tags": [
+      "IT·개발",
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-06",
+    "applyEnd": "2026-11-16",
+    "activityStart": "2026-11-16",
+    "activityEnd": "2026-11-16",
+    "grades": [
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "2028년 2월까지 졸업 예정인 대학생(5학기 이상 수료, 기졸업자 제외)",
+    "description": "게임기획·아트·개발·AI 직무 멘토링",
+    "award": "",
+    "link": "https://moabol.co.kr/c/057baf24b0",
+    "real": true,
+    "src": "research100",
+    "srcId": "P054",
+    "place": "온라인·국내",
+    "checkNote": "대학 5학기 이상 등 상세 지원 요건 확인 / 활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p144",
+    "title": "아라뱃길 시민 서포터즈",
+    "host": "케이워터운영관리",
+    "tags": [
+      "서포터즈·기자단",
+      "사회공헌·봉사"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-21",
+    "applyEnd": "2026-11-18",
+    "activityStart": "2026-11-18",
+    "activityEnd": "2026-11-18",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "만 18세 이상 지역 시민 등",
+    "description": "아라뱃길 안전·지역 참여 활동",
+    "award": "",
+    "link": "https://moabol.co.kr/c/5a85444e18",
+    "real": true,
+    "src": "research100",
+    "srcId": "P055",
+    "place": "인천·경기 아라뱃길 일대",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p146",
+    "title": "2027 전시작가 공개모집",
+    "host": "카페385",
+    "tags": [
+      "디자인·영상"
+    ],
+    "region": "전국",
+    "applyStart": "2026-10-21",
+    "applyEnd": "2026-11-22",
+    "activityStart": "2026-11-22",
+    "activityEnd": "2026-11-22",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "부산 지역 신진·청년 예술가, 자체 전시 기획·운영 가능한 개인·팀",
+    "description": "예술작품 전시 참여작가 모집",
+    "award": "전시공간 1개월 무상·포스터/배너 제작·홍보지원",
+    "link": "https://gcontest.co.kr/front/m/comp/view/37902",
+    "real": true,
+    "src": "research100",
+    "srcId": "P057",
+    "place": "부산 영도구 카페385",
+    "checkNote": "2027년 중 전시 월 협의, 정확한 전시일 미정 / 활동·교육 기간 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p148",
+    "title": "픽콘 캠퍼스 크루 3기",
+    "host": "픽콘",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-03",
+    "applyEnd": "2026-11-22",
+    "activityStart": "2026-11-22",
+    "activityEnd": "2026-11-22",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "캠퍼스 크루 신청 가능자(재학·휴학 조건 원문 확인)",
+    "description": "대학생 대상 서비스 홍보·체험",
+    "award": "",
+    "link": "https://moabol.co.kr/c/9e5a6b0bc6",
+    "real": true,
+    "src": "research100",
+    "srcId": "P059",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p149",
+    "title": "씨티–경희대 NGO 인턴십 21기",
+    "host": "한국씨티은행",
+    "tags": [
+      "사회공헌·봉사",
+      "금융·경제"
+    ],
+    "region": "전국",
+    "applyStart": "2026-10-26",
+    "applyEnd": "2026-11-23",
+    "activityStart": "2026-12-21",
+    "activityEnd": "2027-02-12",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "국내 대학(원) 재·휴학생 등(박사 과정 제외 및 외국인 TOPIK5 등 세부 조건)",
+    "description": "비영리단체·NGO 현장 실무 경험",
+    "award": "활동비 최대 200만원(4주 100만원씩, 조건 확인)",
+    "link": "https://moabol.co.kr/c/92287200c3",
+    "real": true,
+    "src": "research100",
+    "srcId": "P060",
+    "place": "전국(배치 NGO 소재지)",
+    "checkNote": "",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p150",
+    "title": "AI 그로스 데이터 분석 실무 과정",
+    "host": "SeSAC 강북/BDAI",
+    "tags": [
+      "IT·개발",
+      "마케팅·홍보"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-12",
+    "applyEnd": "2026-11-20",
+    "activityStart": "2026-11-30",
+    "activityEnd": "2027-02-23",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "SeSAC 교육 대상 청년(서울 거주·구직 등 세부 기준 확인)",
+    "description": "Python·SQL·머신러닝·데이터 분석 프로젝트",
+    "award": "",
+    "link": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1261&searchCampusSn=&searchCrsNm=&searchRcrtStts=",
+    "real": true,
+    "src": "research100",
+    "srcId": "P061",
+    "place": "서울 강북구",
+    "checkNote": "공식 SeSAC 과정 상세 페이지로 신청 링크 보완 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p151",
+    "title": "포트폴리오 같이 만들기",
+    "host": "Apple Developer Academy",
+    "tags": [
+      "기획·아이디어",
+      "IT·개발"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-17",
+    "applyEnd": "2026-11-17",
+    "activityStart": "2026-11-17",
+    "activityEnd": "2026-11-17",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "누구나 참여 가능",
+    "description": "경험 정리·포트폴리오 작성 온라인 워크숍",
+    "award": "",
+    "link": "https://developeracademy.postech.ac.kr/event/lifelonglearn26-wkp",
+    "real": true,
+    "src": "research100",
+    "srcId": "P062",
+    "place": "온라인 Zoom",
+    "checkNote": "행사일은 11/17, 접수 시작일은 공식 페이지에 미표기 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p152",
+    "title": "디지털트윈·XR 기반 AI 시뮬레이션",
+    "host": "KAIST",
+    "tags": [
+      "IT·개발",
+      "디자인·영상"
+    ],
+    "region": "전국",
+    "applyStart": "2026-10-01",
+    "applyEnd": "2026-11-13",
+    "activityStart": "2026-12-02",
+    "activityEnd": "2026-12-03",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "충남 소재 반도체·디스플레이 소재·부품·장비 기업 재직자",
+    "description": "Unity·XR·AI 활용 산업 시뮬레이션, 재직자 대상",
+    "award": "",
+    "link": "https://www.blaybus.com/program/1118/landing",
+    "real": true,
+    "src": "research100",
+    "srcId": "P063",
+    "place": "충남 천안시 서북구(충남제조기술융합센터)",
+    "checkNote": "기존 12/02 마감 표기는 실제 교육 시작일! 주최 강의 상세에 11/13 18:00 접수 마감 명시. 플랫폼 메타 '9/22부터 상시모집'과 본문 '10/01부터' 충돌, 신청기간 본문 기준 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p153",
+    "title": "디스커버리투어 화학·재료·소재 특집",
+    "host": "LG사이언스파크",
+    "tags": [
+      "IT·개발",
+      "기획·아이디어"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-11",
+    "applyEnd": "2026-11-20",
+    "activityStart": "2026-11-27",
+    "activityEnd": "2026-11-27",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "화학·재료·소재 관련 전공 대학(원)생(휴학생 등 세부 기준 확인)",
+    "description": "산업 현장·연구개발 분야 이해",
+    "award": "",
+    "link": "https://cbe.kaist.ac.kr/boards/view/job_openings/2196",
+    "real": true,
+    "src": "research100",
+    "srcId": "P065",
+    "place": "서울 강서구 마곡 LG사이언스파크",
+    "checkNote": "KAIST 대학 게시판 상세 공고에 따른 일정 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p154",
+    "title": "카카오테크 부트캠프 AI 개발 5기",
+    "host": "카카오·구름",
+    "tags": [
+      "IT·개발",
+      "기획·아이디어"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-19",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-12-28",
+    "activityEnd": "2027-06-29",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "AI 개발 취업 희망자·교육 선발기준 및 KDT 조건 충족자",
+    "description": "AI 모델링·LLM·서비스 개발 실무",
+    "award": "",
+    "link": "https://www.tomatodle.com/education/2bb6a209-998a-48ca-9b6c-4b901f6a21fb",
+    "real": true,
+    "src": "research100",
+    "srcId": "P066",
+    "place": "경기 성남 판교·온라인",
+    "checkNote": "내일배움카드 및 자부담 여부 모집기관 확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p155",
+    "title": "UX/UI 디자인 실전캠프 7기",
+    "host": "에이아이네이션",
+    "tags": [
+      "디자인·영상",
+      "IT·개발"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-12-16",
+    "activityStart": "2026-12-17",
+    "activityEnd": "2027-04-16",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "UX/UI 취업 희망자(내일배움카드·KDT 대상 자격 확인)",
+    "description": "사용자 경험·인터페이스 디자인 프로젝트",
+    "award": "",
+    "link": "https://itcampus.hankyung.com/promotion/20261106-b27165/main.html?v=202611101046",
+    "real": true,
+    "src": "research100",
+    "srcId": "P067",
+    "place": "서울 영등포구",
+    "checkNote": "교육 자부담 안내 확인 필요 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p156",
+    "title": "스튜디오 순천 애니메이션 스쿨 2기",
+    "host": "순천시",
+    "tags": [
+      "디자인·영상",
+      "창업"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-11-27",
+    "activityStart": "2026-12-21",
+    "activityEnd": "2027-03-26",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "만 19세 이상 애니메이션 창작 관심자 등",
+    "description": "애니메이션 기획·제작·사업화 멘토링",
+    "award": "",
+    "link": "https://linkareer.com/activity/363572",
+    "real": true,
+    "src": "research100",
+    "srcId": "P068",
+    "place": "전남 순천시",
+    "checkNote": "지역 외 참여자 숙식·교통 지원 여부 원문 확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p157",
+    "title": "AIMING AI 교육",
+    "host": "상명대학교",
+    "tags": [
+      "IT·개발",
+      "기획·아이디어"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-12",
+    "applyEnd": "2026-11-22",
+    "activityStart": "2026-12-15",
+    "activityEnd": "2027-01-29",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "AI 관련 교육 지원 자격 충족자(연령·학적 원문 확인)",
+    "description": "인공지능 활용 교육",
+    "award": "",
+    "link": "https://www.tomatodle.com/education/c7e3c0eb-e815-47a1-84bc-cbf7bd59e06a",
+    "real": true,
+    "src": "research100",
+    "srcId": "P069",
+    "place": "서울 종로구",
+    "checkNote": "모집 헤더 11/12, 상세 본문 10/12: 시작일 불일치, 상세 본문 기준 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p158",
+    "title": "생성형 AI 핀테크 기획자 양성과정",
+    "host": "노브레이크",
+    "tags": [
+      "금융·경제",
+      "IT·개발"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-04",
+    "applyEnd": "2026-12-01",
+    "activityStart": "2026-12-29",
+    "activityEnd": "2027-03-18",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "서울 거주·거소 중인 만 15세 이상 청년 등 SeSAC 신청기준 충족자",
+    "description": "생성형 AI를 활용한 금융 서비스 기획",
+    "award": "",
+    "link": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1150",
+    "real": true,
+    "src": "research100",
+    "srcId": "P070",
+    "place": "서울 중랑구",
+    "checkNote": "시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p159",
+    "title": "AI 그로스마케팅 풀스택 마스터캠프",
+    "host": "데이원컴퍼니",
+    "tags": [
+      "마케팅·홍보",
+      "IT·개발"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-02",
+    "applyEnd": "2026-11-29",
+    "activityStart": "2026-12-21",
+    "activityEnd": "2027-03-19",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "AI 마케팅·데이터 분석 관련 직무 취업 희망 청년(SeSAC 조건 확인)",
+    "description": "AI 마케팅·데이터 기반 성과 분석",
+    "award": "",
+    "link": "https://www.tomatodle.com/education/3ef092fd-5f9c-486c-91c0-2de346c47793",
+    "real": true,
+    "src": "research100",
+    "srcId": "P071",
+    "place": "서울 강서구",
+    "checkNote": "기존 마감 11/29, 다른 공고 11/28로 상충; 원문 마감 재확인 필요 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p160",
+    "title": "2026 KITA 국제컨퍼런스",
+    "host": "한국무역협회",
+    "tags": [
+      "글로벌·해외",
+      "금융·경제"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-05",
+    "applyEnd": "2026-11-27",
+    "activityStart": "2026-11-27",
+    "activityEnd": "2026-11-27",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "무역·국제 경제 관심 기업·대학생·일반인(참가 조건 확인)",
+    "description": "글로벌 무역·경제안보·산업 전략 강연",
+    "award": "",
+    "link": "https://trade-conference2026.kita.net/",
+    "real": true,
+    "src": "research100",
+    "srcId": "P072",
+    "place": "서울 강남구",
+    "checkNote": "시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p161",
+    "title": "데이터 기반 상품기획·PM·MD 부트캠프",
+    "host": "팀스파르타",
+    "tags": [
+      "기획·아이디어",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-10-29",
+    "applyEnd": "2026-12-28",
+    "activityStart": "2026-12-28",
+    "activityEnd": "2026-12-28",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "프로덕트·상품기획·MD·PM 직무 취업 희망자(훈련 지원 자격 확인)",
+    "description": "상품기획·프로덕트 관리·데이터 활용",
+    "award": "",
+    "link": "https://linkareer.com/activity/359876",
+    "real": true,
+    "src": "research100",
+    "srcId": "P074",
+    "place": "온라인·전국",
+    "checkNote": "교육 기간은 모집 페이지에서 명확히 확인되지 않음 / 활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p162",
+    "title": "피지컬 AI 데이터 실무 부트캠프",
+    "host": "성균관대학교",
+    "tags": [
+      "IT·개발",
+      "기획·아이디어"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-02",
+    "applyEnd": "2026-12-14",
+    "activityStart": "2026-12-28",
+    "activityEnd": "2027-06-16",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "AI·데이터 실무 취업 희망자(국민내일배움카드 등 세부 자격)",
+    "description": "피지컬 AI·데이터 분석 실무",
+    "award": "",
+    "link": "https://www.skkukdt.re.kr/courses/physical-ai/",
+    "real": true,
+    "src": "research100",
+    "srcId": "P075",
+    "place": "서울 강남구",
+    "checkNote": "시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p163",
+    "title": "Microsoft DATA SCHOOL 6기",
+    "host": "Microsoft Academy",
+    "tags": [
+      "IT·개발",
+      "글로벌·해외"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-02",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-12-07",
+    "activityEnd": "2027-06-03",
+    "grades": [
+      "졸업예정"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "IT·데이터 취업 희망자(4년제 학위·졸업예정, KDT 자격 등 확인)",
+    "description": "Azure 클라우드·데이터 분석·실전 프로젝트",
+    "award": "",
+    "link": "https://ms-academy.kr/data",
+    "real": true,
+    "src": "research100",
+    "srcId": "P076",
+    "place": "전국·서울",
+    "checkNote": "일반 모집 11/02~11/15, 얼리버드 10/19~11/01. 자부담 약 50만원 안내 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p164",
+    "title": "AI 미래배터리 캠퍼스 1기",
+    "host": "경희대·KG ICT",
+    "tags": [
+      "IT·개발",
+      "환경·ESG"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-14",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-11-17",
+    "activityEnd": "2027-02-03",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "배터리·AI 융합 직무 희망자(프로그램별 선발 조건 확인)",
+    "description": "이차전지 데이터 분석·AI 모델링",
+    "award": "",
+    "link": "https://www.all-con.co.kr/view/contest/543920",
+    "real": true,
+    "src": "research100",
+    "srcId": "P077",
+    "place": "서울 종로구",
+    "checkNote": "시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p165",
+    "title": "K-POP 비주얼 크리에이티브 과정",
+    "host": "SeSAC 강동",
+    "tags": [
+      "디자인·영상",
+      "IT·개발"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-26",
+    "applyEnd": "2026-11-22",
+    "activityStart": "2026-12-14",
+    "activityEnd": "2027-02-26",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "서울 거주·거소 중인 15세 이상 등 SeSAC 자격 충족자",
+    "description": "가상 아티스트·앨범아트·3D 영상 제작",
+    "award": "",
+    "link": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1431&searchCampusSn=&searchCrsNm=&searchRcrtStts=",
+    "real": true,
+    "src": "research100",
+    "srcId": "P078",
+    "place": "서울 강동구",
+    "checkNote": "시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p166",
+    "title": "AI 프로덕트 마케터 3기",
+    "host": "SeSAC 구로/하이테커",
+    "tags": [
+      "마케팅·홍보",
+      "IT·개발"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-02",
+    "applyEnd": "2026-11-29",
+    "activityStart": "2026-12-14",
+    "activityEnd": "2027-03-12",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "서울 거주·거소 만 15세 이상 등 SeSAC 청년 수강 자격자",
+    "description": "기업 연계 실전 마케팅 프로젝트",
+    "award": "",
+    "link": "https://sesac.seoul.kr/sesac/course/offline/courseDetail.do?crsSn=1440",
+    "real": true,
+    "src": "research100",
+    "srcId": "P079",
+    "place": "서울 구로구",
+    "checkNote": "시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p167",
+    "title": "2배속 콘텐츠 마케팅 인턴십 11기",
+    "host": "모비커리어에듀",
+    "tags": [
+      "마케팅·홍보",
+      "디자인·영상"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-02",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-11-17",
+    "activityEnd": "2026-12-01",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "콘텐츠 마케팅 직무 관심 대학생·취준생 등",
+    "description": "AI 콘텐츠 제작·META 광고 집행·성과 분석",
+    "award": "",
+    "link": "https://linkareer.com/activity/361949",
+    "real": true,
+    "src": "research100",
+    "srcId": "P080",
+    "place": "전국·온라인",
+    "checkNote": "유료 과정 약 13만원 안내 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p168",
+    "title": "Vibe Coding 기초 무료특강",
+    "host": "중앙정보기술인재개발원",
+    "tags": [
+      "IT·개발",
+      "기획·아이디어"
+    ],
+    "region": "전국",
+    "applyStart": "2026-10-26",
+    "applyEnd": "2026-11-20",
+    "activityStart": "2026-11-21",
+    "activityEnd": "2026-11-21",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "AI 도구 활용 개발·코딩 관심자",
+    "description": "AI 활용 웹·앱 제작 기초, 3시간 특강",
+    "award": "",
+    "link": "https://moabol.co.kr/c/ac577fb8ce",
+    "real": true,
+    "src": "research100",
+    "srcId": "P081",
+    "place": "국내(교육장 공고 확인)",
+    "checkNote": "11/21 단기 특강 운영 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p169",
+    "title": "K-POP 마케터 실무 교육 3기",
+    "host": "SeSAC 성동",
+    "tags": [
+      "마케팅·홍보",
+      "디자인·영상"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-12-06",
+    "activityStart": "2026-12-06",
+    "activityEnd": "2026-12-06",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "K-POP 콘텐츠·마케팅 직무 관심자(SeSAC 서울 자격 확인)",
+    "description": "엔터테인먼트 마케팅·포트폴리오 구축",
+    "award": "",
+    "link": "https://moabol.co.kr/c/38791cf5e4",
+    "real": true,
+    "src": "research100",
+    "srcId": "P082",
+    "place": "서울 성동구",
+    "checkNote": "교육기간 및 상세 참가 조건 확인 필요 / 활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p170",
+    "title": "CATIA 첨단 모빌리티 스쿨 6기",
+    "host": "다쏘시스템코리아",
+    "tags": [
+      "디자인·영상",
+      "IT·개발"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-12-20",
+    "activityStart": "2026-12-20",
+    "activityEnd": "2026-12-20",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "자동차·기계 설계 취업 희망자(CATIA 교육 선발 조건 확인)",
+    "description": "CATIA 기반 자동차·모빌리티 설계",
+    "award": "",
+    "link": "https://moabol.co.kr/c/8fd15f6056",
+    "real": true,
+    "src": "research100",
+    "srcId": "P083",
+    "place": "국내(교육장 공고 확인)",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p171",
+    "title": "AI 올라운더 창업가육성과정 8기",
+    "host": "디지플래닛",
+    "tags": [
+      "창업",
+      "IT·개발"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-09-28",
+    "applyEnd": "2026-11-16",
+    "activityStart": "2026-11-16",
+    "activityEnd": "2026-11-16",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "예비 창업자 등 국민내일배움카드 교육 자격 충족자",
+    "description": "AI 기획·개발·마케팅·창업 실무",
+    "award": "",
+    "link": "https://moabol.co.kr/c/7ac382a042",
+    "real": true,
+    "src": "research100",
+    "srcId": "P084",
+    "place": "국내·온라인 여부 확인",
+    "checkNote": "참여 자부담과 교육 기간 확인 필요 / 활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p172",
+    "title": "실전 모의면접 프로그램",
+    "host": "부산진구 청년마루",
+    "tags": [
+      "기획·아이디어"
+    ],
+    "region": "전국",
+    "applyStart": "2026-10-30",
+    "applyEnd": "2026-11-19",
+    "activityStart": "2026-11-19",
+    "activityEnd": "2026-11-19",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "만 15~39세 청년(부산진구 이용 조건 확인)",
+    "description": "취업 면접 연습·실무 피드백",
+    "award": "",
+    "link": "https://moabol.co.kr/c/d04bb1de9e",
+    "real": true,
+    "src": "research100",
+    "srcId": "P085",
+    "place": "부산 부산진구",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p173",
+    "title": "청년 리커넥트 취업마스터특강 5기",
+    "host": "서울청년센터 서초",
+    "tags": [
+      "기획·아이디어"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-28",
+    "applyEnd": "2026-11-19",
+    "activityStart": "2026-11-19",
+    "activityEnd": "2026-11-19",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "청년·취업준비생(서울청년센터 서초 이용 조건 확인)",
+    "description": "취업 준비·진로 역량 강화",
+    "award": "",
+    "link": "https://moabol.co.kr/c/449fdfda3f",
+    "real": true,
+    "src": "research100",
+    "srcId": "P086",
+    "place": "서울 서초구",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p174",
+    "title": "NEXUS CONNECT 투자 밋업 데이",
+    "host": "충남창조경제혁신센터",
+    "tags": [
+      "창업",
+      "금융·경제"
+    ],
+    "region": "전국",
+    "applyStart": "2026-10-16",
+    "applyEnd": "2026-11-16",
+    "activityStart": "2026-11-16",
+    "activityEnd": "2026-11-16",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "업력 10년 미만 반도체 분야 스타트업 등",
+    "description": "반도체 스타트업 투자·전략적 협력 상담",
+    "award": "",
+    "link": "https://moabol.co.kr/c/48da45b987",
+    "real": true,
+    "src": "research100",
+    "srcId": "P087",
+    "place": "충남(행사장 확인)",
+    "checkNote": "일반 학생 대상 프로그램이 아닌 초기 기업 대상 행사 / 활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p175",
+    "title": "2026 충청 스타트업 벤처포럼 2회차",
+    "host": "호서대 창업중심대학사업단 등",
+    "tags": [
+      "창업",
+      "기획·아이디어"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-10",
+    "applyEnd": "2026-11-17",
+    "activityStart": "2026-11-17",
+    "activityEnd": "2026-11-17",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "스타트업·창업에 관심 있는 참석자(세부 대상 확인)",
+    "description": "오픈이노베이션·스타트업 교류",
+    "award": "",
+    "link": "https://moabol.co.kr/c/c76e55ef8c",
+    "real": true,
+    "src": "research100",
+    "srcId": "P088",
+    "place": "충청권(행사장 확인)",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p176",
+    "title": "Re-Boot : Finale 성과공유회",
+    "host": "대전창조경제혁신센터",
+    "tags": [
+      "창업",
+      "금융·경제"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-05",
+    "applyEnd": "2026-11-26",
+    "activityStart": "2026-11-26",
+    "activityEnd": "2026-11-26",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "창업·재도전 창업 관심자",
+    "description": "재도전 창업 성과공유·네트워킹",
+    "award": "",
+    "link": "https://moabol.co.kr/c/a775714f65",
+    "real": true,
+    "src": "research100",
+    "srcId": "P089",
+    "place": "대전",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p177",
+    "title": "제122회 대학생 기업경영 체험스쿨",
+    "host": "DB그룹 인재개발원",
+    "tags": [
+      "금융·경제",
+      "기획·아이디어"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-10-19",
+    "applyEnd": "2026-11-13",
+    "activityStart": "2026-11-13",
+    "activityEnd": "2026-11-13",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대학생 개인 또는 2~3인팀",
+    "description": "기업경영 실습·현직자 멘토링",
+    "award": "수료증·기념품, 우수팀 상품",
+    "link": "https://thinkyou.co.kr/mobile/extAct/67532/",
+    "real": true,
+    "src": "research100",
+    "srcId": "P090",
+    "place": "온라인(Zoom)",
+    "checkNote": "DB그룹 인재개발원. 온라인 프로그램 / 활동·교육 기간 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p178",
+    "title": "2027 레드불 대학생 마케터",
+    "host": "레드불 코리아",
+    "tags": [
+      "마케팅·홍보",
+      "글로벌·해외"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-30",
+    "applyEnd": "2026-11-27",
+    "activityStart": "2026-11-27",
+    "activityEnd": "2026-11-27",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "서울·수도권 대학 재학생·휴학생 등",
+    "description": "글로벌 브랜드 캠퍼스 마케팅·프로모션",
+    "award": "활동비 및 브랜드 체험 기회(지급 조건 공고 참조)",
+    "link": "https://moabol.co.kr/c/fb82f69058",
+    "real": true,
+    "src": "research100",
+    "srcId": "P091",
+    "place": "서울·수도권",
+    "checkNote": "활동·교육 기간 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p179",
+    "title": "SQLD 개정판 베타리더 모집",
+    "host": "골든래빗",
+    "tags": [
+      "IT·개발"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-11-05",
+    "applyEnd": "2026-11-22",
+    "activityStart": "2026-11-22",
+    "activityEnd": "2026-11-22",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "SQLD 자격증 수험생·IT 학습자 등",
+    "description": "SQLD 교재 사전 검토·학습 피드백",
+    "award": "베타리더 도서 제공 등(조건 확인)",
+    "link": "https://moabol.co.kr/c/2cd2880467",
+    "real": true,
+    "src": "research100",
+    "srcId": "P092",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p180",
+    "title": "2026 세계 토양의 날 챌린지",
+    "host": "기후에너지환경부",
+    "tags": [
+      "환경·ESG",
+      "사회공헌·봉사"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-10-26",
+    "applyEnd": "2026-12-05",
+    "activityStart": "2026-12-05",
+    "activityEnd": "2026-12-05",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "토양 보전 캠페인 참가자(참여 조건 확인)",
+    "description": "토양 보전과 환경 인식 확산 캠페인",
+    "award": "",
+    "link": "https://moabol.co.kr/c/9650e5a882",
+    "real": true,
+    "src": "research100",
+    "srcId": "P093",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p181",
+    "title": "제1회 도봉 민간기록물 수집 공모전",
+    "host": "도봉문화원",
+    "tags": [
+      "사회공헌·봉사",
+      "기획·아이디어"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-11-02",
+    "applyEnd": "2026-12-03",
+    "activityStart": "2026-12-03",
+    "activityEnd": "2026-12-03",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "도봉구 역사·생활문화 기록물 보유자 등",
+    "description": "지역 역사 관련 기록물 발굴·제출",
+    "award": "",
+    "link": "https://moabol.co.kr/c/5d83736998",
+    "real": true,
+    "src": "research100",
+    "srcId": "P094",
+    "place": "서울 도봉구",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p182",
+    "title": "계단뿌셔클럽 가을 정복활동",
+    "host": "계단뿌셔클럽",
+    "tags": [
+      "사회공헌·봉사"
+    ],
+    "region": "전국",
+    "applyStart": "2026-10-14",
+    "applyEnd": "2026-12-04",
+    "activityStart": "2026-12-04",
+    "activityEnd": "2026-12-04",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "시민·이동약자 접근성 기록 활동에 관심 있는 자",
+    "description": "이동약자를 위한 접근성 정보 조사",
+    "award": "",
+    "link": "https://moabol.co.kr/c/108c7e9679",
+    "real": true,
+    "src": "research100",
+    "srcId": "P095",
+    "place": "전국(참여 가능 지역 확인)",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p183",
+    "title": "카봇s 자동차 커뮤니티 서포터즈",
+    "host": "솔루션디 오토모빌",
+    "tags": [
+      "서포터즈·기자단",
+      "마케팅·홍보"
+    ],
+    "region": "온라인",
+    "applyStart": "2026-09-29",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-11-30",
+    "activityEnd": "2026-11-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "차량 커뮤니티 활동·SNS 콘텐츠 제작 관심자",
+    "description": "자동차 커뮤니티·SNS 콘텐츠 활동",
+    "award": "",
+    "link": "https://moabol.co.kr/c/b5b0ee45fd",
+    "real": true,
+    "src": "research100",
+    "srcId": "P096",
+    "place": "전국",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p184",
+    "title": "대구 대학(원) AI 드래프톤",
+    "host": "대구시",
+    "tags": [
+      "IT·개발",
+      "기획·아이디어"
+    ],
+    "region": "대구·경북",
+    "applyStart": "2026-11-04",
+    "applyEnd": "2026-11-15",
+    "activityStart": "2026-11-15",
+    "activityEnd": "2026-11-15",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "대구 지역 대학(원)생(세부 학적·팀 조건 확인)",
+    "description": "대학(원)생 팀 기반 AI 아이디어·기술 경진",
+    "award": "",
+    "link": "https://moabol.co.kr/c/6bcd537474",
+    "real": true,
+    "src": "research100",
+    "srcId": "P097",
+    "place": "대구",
+    "checkNote": "학적 및 지역 제한 원문 확인 필요 / 활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p185",
+    "title": "퍼스널컬러 브랜딩 프로그램",
+    "host": "서울청년센터 강북",
+    "tags": [
+      "마케팅·홍보",
+      "디자인·영상"
+    ],
+    "region": "수도권",
+    "applyStart": "2026-10-28",
+    "applyEnd": "2026-11-16",
+    "activityStart": "2026-11-16",
+    "activityEnd": "2026-11-16",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "청년(서울청년센터 강북 이용 조건 확인)",
+    "description": "청년 이미지·자기 브랜딩 체험",
+    "award": "",
+    "link": "https://moabol.co.kr/c/8df65bb227",
+    "real": true,
+    "src": "research100",
+    "srcId": "P098",
+    "place": "서울 강북구",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p186",
+    "title": "해양수도 부산·북극항로 OX 퀴즈대회",
+    "host": "부산시 등",
+    "tags": [
+      "기획·아이디어"
+    ],
+    "region": "전국",
+    "applyStart": "2026-11-09",
+    "applyEnd": "2026-11-25",
+    "activityStart": "2026-11-25",
+    "activityEnd": "2026-11-25",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "부산 시민 등 행사 참가 조건 충족자",
+    "description": "해양산업과 북극항로 관련 시민 퀴즈",
+    "award": "",
+    "link": "https://moabol.co.kr/c/186465621c",
+    "real": true,
+    "src": "research100",
+    "srcId": "P099",
+    "place": "부산",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  },
+  {
+    "id": "p187",
+    "title": "옥보영과 함께하는 아주 특별한 여행",
+    "host": "충북문화재단",
+    "tags": [
+      "디자인·영상",
+      "사회공헌·봉사"
+    ],
+    "region": "전국",
+    "applyStart": "2026-10-05",
+    "applyEnd": "2026-11-30",
+    "activityStart": "2026-11-30",
+    "activityEnd": "2026-11-30",
+    "grades": [
+      "1학년",
+      "2학년",
+      "3학년",
+      "4학년",
+      "졸업예정",
+      "졸업생"
+    ],
+    "majors": [
+      "전체"
+    ],
+    "eligibility": "문화·여행 체험 관심자(세부 조건 확인)",
+    "description": "문화예술 관련 여행·체험 프로그램",
+    "award": "",
+    "link": "https://moabol.co.kr/c/03fdb123f6",
+    "real": true,
+    "src": "research100",
+    "srcId": "P100",
+    "place": "충북",
+    "checkNote": "활동·교육 기간 미확인 / 시상·혜택 미확인",
+    "trust": {
+      "level": "check",
+      "hostType": "기타",
+      "verifiedAt": "",
+      "verifiedBy": "모집 사이트 조사 자료 기준(2026-11-13) · 주최 공식 공지 대조 전",
+      "officialDomain": "",
+      "channel": "모집 사이트 링크",
+      "fee": "무료",
+      "pay": ""
+    }
+  }
+]
